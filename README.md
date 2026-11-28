@@ -165,4 +165,3 @@ gm.carelli@unesp.br
 ---
 
 **Note**: This project is under active development. Features and APIs may change.
-Hello World
