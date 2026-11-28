@@ -17,13 +17,10 @@ venv/
 chatgpt-ocr/
 old/
 general_study/essays/
-general_study/llm_prompts/
-general_study/Notebooks/
 # -----------------------------
 # Scripts / Notebooks
 # -----------------------------
-resumo.ipynb
-*.ipynb
+
 # -----------------------------
 # Compiled files
 # -----------------------------
