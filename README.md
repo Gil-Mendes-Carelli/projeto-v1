@@ -75,31 +75,35 @@ pip install -e .
 ## 💻 Usage
 
 ### Basic Document Processing
+Run this example from `general_study/` after installing the project in editable mode. Replace the essay path with an existing `.docx` file.
 ```python
-from pathlib import Path
-from processors import file_processor_v2
-from host.ollama_client import OllamaClient
 import os
+from pathlib import Path
 
-# Initialize client
-client = OllamaClient()
-client.connect_to_host(host_url=os.getenv("OLLAMA_HOST"))
+from dotenv import load_dotenv
+from host.ollama_client import OllamaClient
+from processors import file_processor
 
-# Load system role/instructions
-system_role = file_processor_v2.load_system_role_from_file(
-    Path("path/to/instructions.txt")
-)
+dotenv_path: Path = Path("../.env")
+load_dotenv(dotenv_path=dotenv_path)
 
-# Configure processing
-config = file_processor_v2.ProcessFilesConfig(
-    file_path=Path("path/to/document.docx"),
-    model_name="llama3.1:latest",
+host_url: str | None = os.getenv("OLLAMA_HOST")
+if not host_url:
+    raise ValueError("Set OLLAMA_HOST in the repository-root .env file.")
+
+client: OllamaClient = OllamaClient().connect_to_host(host_url=host_url)
+prompt_path: Path = Path("llm_prompts/c5-prompt.txt")
+system_role: str = prompt_path.read_text(encoding="utf-8")
+essay_path: Path = Path("essays/my-essay.docx")
+
+config: file_processor.ProcessFilesConfig = file_processor.ProcessFilesConfig(
+    file_path=essay_path,
+    model_name="llama3.1:8b",
     client=client,
-    system_role=system_role
+    system_role=system_role,
 )
 
-# Process document
-response = file_processor_v2.process_files(config)
+response: str = file_processor.process_file(config=config)
 print(response)
 ```
 
