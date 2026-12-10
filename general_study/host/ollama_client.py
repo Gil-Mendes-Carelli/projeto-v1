@@ -10,17 +10,15 @@ from .llm_host import HostClient
 log_file_path = Path(__file__).parent / "ollama-client-log.txt"
 txt_logger = setup_txt_logger(__name__, log_file_path)
 
-# model's parameters 
-TEMPERATURE = 0.2
-TOP_P = 0.9
-# TOP_K = 20
-REPEAT_PENALTY = 1.1
+# Client's configs
+model_parameter_config: dict[str, float] = {
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "repeat_penalty": 1.1
+}
 
-# @dataclass(slots=True)
-# class OllamaConfig:
-#     temperature: float
-#     top_p: float
-#     repeat_penalty: float
+
+
 
 class OllamaConnectionError(Exception):
     pass
@@ -29,16 +27,11 @@ class OllamaConnectionError(Exception):
 class OllamaClient(HostClient):
 
     _client: ollama.Client | None
-    options: dict[str, float] | None
+    model_parameter_config: dict[str, float] | None
 
-    def __init__(self) -> None:
+    def __init__(self, configs: dict[str, float] | None = model_parameter_config) -> None:
         self._client: ollama.Client = None
-        self.options = {
-            "temperature": TEMPERATURE,
-            "top_p": TOP_P,
-            # "top_k": TOP_K,
-            "repeat_penalty": REPEAT_PENALTY,
-        }
+        self.model_parameter_config = configs
 
     def connect_to_host(self, host_url: str) -> "OllamaClient":
         try:
@@ -79,14 +72,14 @@ class OllamaClient(HostClient):
             if response:
                 formatted_output: str = "Resposta completa da API:\n"
 
-                # Exibir modelos de forma mais legível
+                # Simplifying the output to show only model names and sizes
                 for model in response["models"]:
-                    # Acessando os atributos corretamente do objeto Model
+                    # Extracting model name and size
                     model_name = model.model
                     model_size = model.size
 
-                    # Formatando o tamanho para uma representação mais legível
-                    size_gb = model_size / (1024**3)  # Converter bytes para GB
+                    # GB conversion
+                    size_gb = model_size / (1024**3) 
 
                     formatted_output += f"{model_name}\n"
                     formatted_output += f"Tamanho: {size_gb:.2f} GB\n"
@@ -105,7 +98,7 @@ class OllamaClient(HostClient):
         options: dict[str, float] | None = None,
     ) -> str:
         if options is None:
-            options = self.options
+            options = self.model_parameter_config 
         try:
             log.info(f"Enviando prompt para o modelo '{model_name}'...")
             txt_logger.info(

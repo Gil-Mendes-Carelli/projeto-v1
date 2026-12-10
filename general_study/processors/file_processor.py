@@ -26,21 +26,19 @@ class ProcessFilesConfig:
 def process_file(config: ProcessFilesConfig) -> str:
     txt_logger.info({"variable": "model name", "value": config.model_name})
 
-    if config.file_path.exists() and config.file_path.is_file():        
+    if config.file_path.exists() and config.file_path.is_file():
         file_text: str = load_text_from_docx_file(config.file_path)
         messages: list[dict[str, str]] = []
         messages.append({"role": "system", "content": config.system_role or ""})
         messages.append({"role": "user", "content": file_text})
 
-        txt_logger.info(
-            {"variable": "config.system_role", "value": config.system_role}
-        )
+        txt_logger.info({"variable": "config.system_role", "value": config.system_role})
         txt_logger.info({"variable": "text", "value": file_text})
 
         response: str = config.client.chat(
             model_name=config.model_name,
             messages=messages,
-            options=config.client.options,
+            options=config.client.model_parameter_config,  # Use the client's model parameter configs
         )
 
         txt_logger.info({"variable": "response", "value": response})

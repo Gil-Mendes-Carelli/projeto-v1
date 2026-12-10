@@ -20,7 +20,7 @@ somos responsável [Somos responsáveis].docx,1
 A era da reinvenção profissional.docx,1
 A qualificação profissional no Brasil.docx,1
 Aumento do desemprego no mundo tecnológico.docx,1
-Avanços tecnológicos.docx,0
+Avanços tecnológicos.docx,1
 Evolução ou regressão humana.docx,0
 Futuro da crise do desemprego.docx,1
 Nações unidas contra o desemprego.docx,1
@@ -36,4 +36,4 @@ Qualificação e o futuro do emprego.docx,1
 Qualificações para o mercado de trabalho.docx,1
 Tempos de IA_.docx,1
 Transformações laborais.docx,1
-execution_time,19.965648500001407
+execution_time,31.862777000002097

@@ -21,7 +21,7 @@ A era da reinvenção profissional.docx,1
 A qualificação profissional no Brasil.docx,1
 Aumento do desemprego no mundo tecnológico.docx,1
 Avanços tecnológicos.docx,0
-Evolução ou regressão humana.docx,0
+Evolução ou regressão humana.docx,
 Futuro da crise do desemprego.docx,1
 Nações unidas contra o desemprego.docx,1
 O advento tecnológico.docx,1
@@ -31,9 +31,9 @@ O progresso da tecnologia.docx,1
 Os impasses do desemprego aliado às mudanças sociais.docx,
 Peão também é gente.docx,1
 Procura-se futuro.docx,1
-Qualificação Coerente.docx,0
+Qualificação Coerente.docx,
 Qualificação e o futuro do emprego.docx,1
 Qualificações para o mercado de trabalho.docx,1
 Tempos de IA_.docx,1
 Transformações laborais.docx,1
-execution_time,1118.9540672000003
+execution_time,485.71439049999753
