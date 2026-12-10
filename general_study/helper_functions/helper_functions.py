@@ -51,8 +51,10 @@ def save_response_to_file(
     output_file_path: Path,
 ) -> None:    
     with output_file_path.open("a", encoding="utf-8") as f:
-        f.write(f"{source_file_name},{response}\n")
-
+        if source_file_name:
+            f.write(f"{source_file_name},{response}\n")
+        else:
+            f.write(f"{response}\n")
 
 def remove_blank_lines_from_txt_file(file_path: str) -> None:
     with open(file_path, "r", encoding="utf-8") as f:
@@ -125,6 +127,13 @@ def calculate_averages_per_index(values: list[list[int]]) -> list[float]:
 
     return averages
     
+def delete_files_in_directory(directory_path: Path) -> None:
+    if not directory_path.exists() or not directory_path.is_dir():
+        raise FileNotFoundError(f"Directory not found: {directory_path}")
+
+    for file in directory_path.iterdir():
+        if file.is_file():
+            file.unlink(missing_ok=True)
 
 ##### End of helpers functions #####
 

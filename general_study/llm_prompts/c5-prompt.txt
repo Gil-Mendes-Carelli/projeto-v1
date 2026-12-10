@@ -45,11 +45,10 @@ F → 0
 ---
 
 ### SAÍDA FINAL (FORMATO FECHADO)
+Retorne APENAS o bloco abaixo.
+Não escreva nenhum texto adicional.
 
-Retorne APENAS o bloco abaixo.  
-Não escreva nenhum texto fora dele.
-
-DESCRITOR 
-<A|B|C|D|E|F>  
-NOTA  
+DESCRITOR
+<A|B|C|D|E|F>
+NOTA
 <0|40|80|120|160|200>

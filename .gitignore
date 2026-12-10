@@ -17,6 +17,11 @@ venv/
 chatgpt-ocr/
 old/
 general_study/essays/
+general_study/final_research/gemma/essays_graded_gemma3
+general_study/final_research/gemma/essays_graded_gemma
+general_study/final_research/mistral/essays_graded
+general_study/final_research/llama3.1/essays_graded
+general_study/final_research/qwen3.8/essays_graded
 # -----------------------------
 # Scripts / Notebooks
 # -----------------------------
