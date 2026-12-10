@@ -1,3 +1,4 @@
+from dataclasses import dataclass
 import ollama
 from logger.logger_config import log
 from logger.txt_logger import setup_txt_logger
@@ -15,6 +16,11 @@ TOP_P = 0.9
 # TOP_K = 20
 REPEAT_PENALTY = 1.1
 
+# @dataclass(slots=True)
+# class OllamaConfig:
+#     temperature: float
+#     top_p: float
+#     repeat_penalty: float
 
 class OllamaConnectionError(Exception):
     pass
