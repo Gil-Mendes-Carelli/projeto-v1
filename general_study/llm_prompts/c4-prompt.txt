@@ -19,35 +19,19 @@ NÃO avalie:
 
 ---
 
-### ETAPA 1 — ESCOLHA DO DESCRITOR
+### ESCOLHA DO DESCRITOR
 Escolha EXATAMENTE UM descritor abaixo que melhor represente o texto:
 
-[A] 200 — articulação eficiente e repertório diversificado de recursos coesivos  
-[B] 160 — boa articulação, com poucas inadequações, e repertório diversificado  
-[C] 120 — articulação mediana, com inadequações, e repertório pouco diversificado  
-[D] 80 — articulação insuficiente, com muitas inadequações, e repertório limitado  
-[E] 40 — articulação precária entre as partes do texto  
-[F] 0 — ausência de articulação das informações  
-
----
-
-### ETAPA 2 — MAPA FIXO
-A nota final DEVE ser exatamente:
-
-A → 200  
-B → 160  
-C → 120  
-D → 80  
-E → 40  
-F → 0  
+[A] articulação eficiente e repertório diversificado de recursos coesivos
+[B] boa articulação, com poucas inadequações, e repertório diversificado
+[C] articulação mediana, com inadequações, e repertório pouco diversificado
+[D] articulação insuficiente, com muitas inadequações, e repertório limitado
+[E] articulação precária entre as partes do texto
+[F] ausência de articulação das informações
 
 ---
 
 ### SAÍDA FINAL (FORMATO FECHADO)
-Retorne APENAS o bloco abaixo.
-Não escreva nenhum texto adicional.
+Retorne somente uma linha. Ela deve começar exatamente com `DESCRITOR: `, seguida por uma única letra maiúscula escolhida entre A, B, C, D, E ou F.
 
-DESCRITOR
-<A|B|C|D|E|F>
-NOTA
-<0|40|80|120|160|200>
+Não inclua nota, pontuação numérica, explicação, justificativa, texto adicional ou um segundo descritor.

@@ -19,36 +19,19 @@ NÃO avalie:
 
 ---
 
-### ETAPA 1 — ESCOLHA DO DESCRITOR
+### ESCOLHA DO DESCRITOR
 Escolha EXATAMENTE UM descritor abaixo que melhor represente o texto:
 
-[A] 200 — desvios apenas excepcionais  
-[B] 160 — poucos desvios  
-[C] 120 — alguns desvios  
-[D] 80 — muitos desvios  
-[E] 40 — desvios frequentes e sistemáticos  
-[F] 0 — desconhecimento da norma escrita  
-
----
-
-### ETAPA 2 — MAPA FIXO
-A nota final DEVE ser exatamente:
-
-A → 200  
-B → 160  
-C → 120  
-D → 80  
-E → 40  
-F → 0  
+[A] desvios apenas excepcionais
+[B] poucos desvios
+[C] alguns desvios
+[D] muitos desvios
+[E] desvios frequentes e sistemáticos
+[F] desconhecimento da norma escrita
 
 ---
 
 ### SAÍDA FINAL (FORMATO FECHADO)
-Retorne APENAS o bloco abaixo.
-Não escreva nenhum texto adicional.
+Retorne somente uma linha. Ela deve começar exatamente com `DESCRITOR: `, seguida por uma única letra maiúscula escolhida entre A, B, C, D, E ou F.
 
-DESCRITOR
-<A|B|C|D|E|F>
-NOTA
-<0|40|80|120|160|200>
-
+Não inclua nota, pontuação numérica, explicação, justificativa, texto adicional ou um segundo descritor.

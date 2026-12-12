@@ -11,7 +11,7 @@ Considere APENAS:
 - Respeito aos Direitos Humanos
 
 NÃO avalie:
-- Atendimento ao tema ou à estrutura dissertivo-argumentativa (Competência 2)
+- Atendimento ao tema ou à estrutura dissertativo-argumentativa (Competência 2)
 - Qualidade da argumentação ou autoria (Competência 3)
 - Mecanismos linguísticos de coesão (Competência 4)
 - Gramática, ortografia ou norma-padrão (Competência 1)
@@ -20,35 +20,19 @@ NÃO avalie:
 
 ---
 
-### ETAPA 1 — ESCOLHA DO DESCRITOR
+### ESCOLHA DO DESCRITOR
 Escolha EXATAMENTE UM descritor abaixo que melhor represente o texto:
 
-[A] 200 — proposta de intervenção muito bem elaborada, detalhada, relacionada ao tema e articulada à discussão  
-[B] 160 — proposta de intervenção bem elaborada, relacionada ao tema e articulada à discussão  
-[C] 120 — proposta de intervenção mediana, relacionada ao tema e articulada à discussão  
-[D] 80 — proposta de intervenção insuficiente ou pouco articulada à discussão  
-[E] 40 — proposta de intervenção vaga, precária ou relacionada apenas ao assunto  
-[F] 0 — ausência de proposta de intervenção ou proposta não relacionada ao tema ou ao assunto
-
----
-
-### ETAPA 2 — MAPA FIXO
-A nota final DEVE ser exatamente:
-
-A → 200  
-B → 160  
-C → 120  
-D → 80  
-E → 40  
-F → 0  
+[A] proposta de intervenção muito bem elaborada, detalhada, relacionada ao tema e articulada à discussão
+[B] proposta de intervenção bem elaborada, relacionada ao tema e articulada à discussão
+[C] proposta de intervenção mediana, relacionada ao tema e articulada à discussão
+[D] proposta de intervenção insuficiente ou pouco articulada à discussão
+[E] proposta de intervenção vaga, precária ou relacionada apenas ao assunto
+[F] ausência de proposta de intervenção ou proposta não relacionada ao tema ou ao assunto
 
 ---
 
 ### SAÍDA FINAL (FORMATO FECHADO)
-Retorne APENAS o bloco abaixo.
-Não escreva nenhum texto adicional.
+Retorne somente uma linha. Ela deve começar exatamente com `DESCRITOR: `, seguida por uma única letra maiúscula escolhida entre A, B, C, D, E ou F.
 
-DESCRITOR
-<A|B|C|D|E|F>
-NOTA
-<0|40|80|120|160|200>
+Não inclua nota, pontuação numérica, explicação, justificativa, texto adicional ou um segundo descritor.

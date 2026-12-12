@@ -1,24 +1,49 @@
 import re
-from typing import Literal
-from pydantic import BaseModel, ValidationError
+from typing import Literal, cast
 
-EXPECTED_FORMAT: re.Pattern = re.compile(
-    r"DESCRITOR\s*\n\s*([A-F])\s*\n\s*NOTA\s*\n\s*(\d+)"
+Descriptor = Literal["A", "B", "C", "D", "E", "F"]
+Result = Descriptor | None
+
+DESCRIPTOR_MARKER_PATTERN: re.Pattern[str] = re.compile(
+    r"\bDESCRITOR\b",
+    re.IGNORECASE,
+)
+DESCRIPTOR_VALUE_PATTERN: re.Pattern[str] = re.compile(
+    r"\bDESCRITOR\b[ \t]*(?:(?::|=)[ \t]*|[ \t]*(?:\r?\n[ \t]*)?)"
+    r"(?:[<\[(][ \t]*)?([A-F])\b",
+    re.IGNORECASE,
+)
+DESCRIPTOR_ONLY_PATTERN: re.Pattern[str] = re.compile(
+    r"^[ \t\r\n]*[<\[(]?[ \t]*([A-F])[ \t]*[>\])]?[.!?,;:]*[ \t\r\n]*$",
+    re.IGNORECASE,
 )
 
 
-class Result(BaseModel):
-    descriptor: Literal["A", "B", "C", "D", "E", "F"]
-    grade: Literal[0, 40, 80, 120, 160, 200]
+def extract_descriptor(answer: str) -> Descriptor | None:
+    marker_matches: list[re.Match[str]] = list(
+        DESCRIPTOR_MARKER_PATTERN.finditer(answer)
+    )
 
-def is_valid_format(answer: str) -> bool:
-    match: re.Match | None = EXPECTED_FORMAT.fullmatch(answer.strip())
-    if not match:
-        return False
-    try:
-        Result(descriptor=match.group(1), grade=int(match.group(2)))
-    except ValidationError:
-        return False
-    return True
-    
-    
+    if marker_matches:
+        if len(marker_matches) != 1:
+            return None
+
+        value_matches: list[re.Match[str]] = list(
+            DESCRIPTOR_VALUE_PATTERN.finditer(answer)
+        )
+        if len(value_matches) != 1:
+            return None
+
+        descriptor_value: str = value_matches[0].group(1).upper()
+        return cast(Descriptor, descriptor_value)
+
+    exact_match: re.Match[str] | None = DESCRIPTOR_ONLY_PATTERN.fullmatch(answer)
+    if exact_match is None:
+        return None
+
+    descriptor_value = exact_match.group(1).upper()
+    return cast(Descriptor, descriptor_value)
+
+
+def is_valid_format(answer: str) -> Result:
+    return extract_descriptor(answer)
