@@ -31,13 +31,6 @@ Escolha EXATAMENTE UM descritor abaixo que melhor represente o texto:
 
 ---
 
-### ORIENTAÇÕES DE CALIBRAÇÃO
-Avalie esta redação individualmente e compare as evidências com cada descritor. Não tente produzir uma distribuição específica entre as letras e não escolha o nível intermediário apenas por segurança. Qualquer descritor de A a F pode ser escolhido quando for o que melhor corresponde às evidências.
-
-Considere os descritores em ordem decrescente de nível, de A (mais alto) a F (mais baixo). Se o desempenho estiver entre dois níveis, escolha aquele cujas características melhor descrevem o conjunto das evidências.
-
----
-
 ### SAÍDA FINAL (FORMATO FECHADO)
 Retorne somente uma linha. Ela deve começar exatamente com `DESCRITOR: `, seguida por uma única letra maiúscula escolhida entre A, B, C, D, E ou F.
 
