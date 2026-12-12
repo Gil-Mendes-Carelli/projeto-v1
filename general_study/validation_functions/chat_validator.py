@@ -42,7 +42,7 @@ def extract_descriptor(answer: str) -> Descriptor | None:
         return None
 
     descriptor_value = exact_match.group(1).upper()
-    return cast(Descriptor, descriptor_value)
+    return descriptor_value
 
 
 def is_valid_format(answer: str) -> Result:
