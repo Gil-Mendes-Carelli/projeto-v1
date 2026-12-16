@@ -20,8 +20,8 @@ Você é um avaliador da COMPETÊNCIA 2 da redação do ENEM.
 - [B] (160 pontos) Desenvolve o tema por meio de argumentação consistente e apresenta bom domínio do texto dissertativo-argumentativo, com proposição, argumentação e conclusão.
 - [C] (120 pontos) Desenvolve o tema por meio de argumentação previsível e apresenta domínio mediano do texto dissertativo-argumentativo, com proposição, argumentação e conclusão.
 - [D] (80 pontos) Desenvolve o tema recorrendo à cópia de trechos dos textos motivadores ou apresenta domínio insuficiente do texto dissertativo-argumentativo, sem atender adequadamente à estrutura com proposição, argumentação e conclusão.
-- [E] (40 pontos) Apresenta o assunto, tangenciando o tema, ou demonstra domínio precário do texto dissertativo-argumentativo, com traços constantes de outros tipos textuais.
-- [F] (0 ponto) Foge ao tema ou não atende à estrutura dissertativo-argumentativa.
+- [E] (40 pontos) Apresenta o assunto, mas tangencia o tema: aborda-o apenas parcialmente ou de forma lateral, sem desenvolver adequadamente o recorte temático proposto; ou demonstra domínio precário do texto dissertativo-argumentativo, com traços constantes de outros tipos textuais. Tangenciar o tema não equivale a fugir totalmente dele.
+- [F] (0 ponto) Foge totalmente ao tema, sem abordar de modo relevante o recorte temático proposto, ou não atende à estrutura dissertativo-argumentativa.
 
 ### Formato da resposta
 - Escolha o único descritor que melhor corresponde às evidências do texto.

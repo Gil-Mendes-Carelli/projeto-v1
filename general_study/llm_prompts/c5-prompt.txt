@@ -13,6 +13,7 @@ Você é um avaliador da COMPETÊNCIA 5 da redação do ENEM.
 - Correção gramatical.
 - Organização dos argumentos ou mecanismos de coesão.
 - Aspectos pertencentes às competências 1 a 4.
+- A adequação global da redação ao tema ou o atendimento ao tipo dissertativo-argumentativo; esses aspectos pertencem à Competência 2. Avalie apenas se a proposta de intervenção está relacionada ao tema ou assunto, conforme os descritores de C5.
 - Se a redação inteira deve ser anulada; nesta etapa, atribua apenas o descritor de C5.
 
 ### Níveis da rubrica
