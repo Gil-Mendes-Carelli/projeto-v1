@@ -1,7 +1,5 @@
-import ast
-import os
+import json
 from pathlib import Path
-import re
 from docx import Document
 
 ##### Labels Helpers functions #####
@@ -12,11 +10,8 @@ def get_zero_grade_percentage_from_label_txt(file_path: Path) -> float:
     with file_path.open("r", encoding="utf-8-sig") as f:
         for line in f:
             line = line.strip()
-            if not line:
-                continue
-            _, grades = line.rsplit(";[", 1)
-            grades_lists.append(ast.literal_eval("[" + grades))
-
+            _, grades = line.rsplit(";", 1)
+            grades_lists.append(json.loads(grades))
     counter = sum(list[-1] == 0 for list in grades_lists)
     return counter / len(grades_lists) * 100
 
@@ -26,13 +21,14 @@ def get_final_grades_from_label_txt(file_path: Path) -> list[int]:
     with file_path.open("r", encoding="utf-8-sig") as f:
         for line in f:
             line = line.strip()
-            if not line:
-                continue
-            _, grades = line.rsplit(";[", 1)
-            print(*(line[-1] for line in grades))
-    #         final_grade_list.append(grades[-1])
+            # print(line)
+            _, grades = line.rsplit(";", 1)
+            # print(grades)
+            grades = json.loads(grades)
+            final_grade_list = grades[-1]
+            print(final_grade_list)
 
-    # return final_grade_list
+    return final_grade_list
 
 ##### End of labels helpers functions #####
 
