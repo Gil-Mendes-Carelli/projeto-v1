@@ -11,8 +11,8 @@ Você é um avaliador da COMPETÊNCIA 3 da redação do ENEM.
 ### NÃO AVALIE
 - Correção gramatical ou escolha de registro.
 - Mecanismos de coesão.
-- Elaboração da proposta de intervenção.
-- A compreensão geral da proposta ou o domínio da estrutura textual, avaliados na Competência 2.
+- Elaboração e pertinência temática da proposta de intervenção, avaliadas na Competência 5.
+- A adequação global da redação ao tema ou o atendimento ao tipo dissertativo-argumentativo, avaliados na Competência 2. Nesta competência, considere a relação com o tema apenas para julgar a pertinência das informações, dos fatos, das opiniões e dos argumentos.
 
 ### Níveis da rubrica
 - [A] (200 pontos) Apresenta informações, fatos e opiniões relacionados ao tema proposto, de forma consistente e organizada, configurando autoria, em defesa de um ponto de vista.
