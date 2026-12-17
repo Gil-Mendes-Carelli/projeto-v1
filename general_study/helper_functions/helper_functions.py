@@ -56,7 +56,7 @@ def save_response_to_file(
 ) -> None:    
     with output_file_path.open("a", encoding="utf-8") as f:
         if source_file_name:
-            f.write(f"{source_file_name},{response}\n")
+            f.write(f"{source_file_name};{response}\n")
         else:
             f.write(f"{response}\n")
 
@@ -261,6 +261,7 @@ def delete_files_in_directory(directory_path: Path) -> None:
     for file in directory_path.iterdir():
         if file.is_file():
             file.unlink(missing_ok=True)
+            
 
 ##### End of helpers functions #####
 
