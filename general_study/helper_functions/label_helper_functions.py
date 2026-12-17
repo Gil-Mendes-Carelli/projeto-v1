@@ -38,6 +38,25 @@ def get_final_grade_from_label_txt(
 
 ##### Grades Helpers functions #####
 
+def get_final_grade_from_result_txt(
+    base_dir_path: Path, ignored_file_name: str = "execution_time.txt"
+) -> dict[str, list[int]]:
+    final_grade_dict: dict[str, list[int]] = {}
+    for file_path in base_dir_path.glob("*.txt"):
+        if file_path.name == ignored_file_name:
+            continue
+        with file_path.open("r", encoding="utf-8-sig") as f:
+            for line in f:
+                line = line.strip()
+                # print(line)
+                essay_name, grades = line.rsplit(";", 1)
+                if essay_name == ignored_file_name:
+                    continue
+                # print(grades)
+                grades = json.loads(grades)
+                final_grade_dict[essay_name] = grades
+
+    return final_grade_dict
 
 def get_zero_grade_percentage_from_result_txt(file_path: Path) -> float:
     grade_list = []
