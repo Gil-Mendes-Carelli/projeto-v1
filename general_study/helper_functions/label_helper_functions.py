@@ -1,6 +1,9 @@
 import json
+import warnings
+from collections.abc import Mapping, Sequence
 from pathlib import Path
 from docx import Document
+from validation_functions import chat_validator as cv
 
 ##### Labels Helpers functions #####
 
@@ -86,23 +89,74 @@ def get_zero_grade_percentage_from_result_txt(file_path: Path) -> float:
     return counter / len(grade_list) * 100
 
 
+GRADE_DESCRIPTOR_TO_SCORE: dict[str, int] = {
+    "A": 200,
+    "B": 160,
+    "C": 120,
+    "D": 80,
+    "E": 40,
+    "F": 0,
+}
+
+
 def get_grade_lists_from_result_dir(
     base_dir_path: Path, ignored_file_name: str = "execution_time.txt"
-) -> dict[str, list[int]]:
-    final_grade_dict: dict[str, list[int]] = {}
-    for file_path in base_dir_path.glob("*.txt"):        
-        with file_path.open("r", encoding="utf-8-sig") as f:
-            for line in f:
-                line = line.strip()
-                # print(line)
-                essay_name, grades = line.rsplit(";", 1)
-                if essay_name == ignored_file_name:
-                    continue
-                # print(grades)
-                grades = json.loads(grades)
-                final_grade_dict[essay_name] = grades
+) -> dict[str, list[cv.Descriptor | None]]:
+    grade_descriptor_dict: dict[str, list[cv.Descriptor | None]] = {}
+    for file_path in sorted(base_dir_path.glob("*.txt")):
+        if file_path.name == ignored_file_name:
+            continue
 
-    return final_grade_dict
+        essay_name: str = f"{file_path.stem}.docx"
+        descriptors: list[cv.Descriptor | None] = []
+        with file_path.open("r", encoding="utf-8-sig") as result_file:
+            line_number: int
+            line: str
+            for line_number, line in enumerate(result_file, start=1):
+                answer: str = line.strip()
+                descriptor: cv.Descriptor | None = cv.extract_descriptor(answer)
+                if descriptor is None:
+                    warnings.warn(
+                        f"No descriptor extracted from {file_path.name!r}, "
+                        f"line {line_number}; storing None.",
+                        RuntimeWarning,
+                        stacklevel=2,
+                    )
+                descriptors.append(descriptor)
+
+        grade_descriptor_dict[essay_name] = descriptors
+
+    return grade_descriptor_dict
+
+
+def convert_grade_descriptors_to_scores(
+    grade_descriptor_dict: Mapping[str, Sequence[str | None]],
+) -> dict[str, list[int | None]]:
+    grade_score_dict: dict[str, list[int | None]] = {}
+    for essay_name, descriptors in grade_descriptor_dict.items():
+        scores: list[int | None] = []
+        for descriptor in descriptors:
+            if descriptor is None:
+                scores.append(None)
+                continue
+
+            score: int | None = GRADE_DESCRIPTOR_TO_SCORE.get(descriptor.upper())
+            if score is None:
+                warnings.warn(
+                    f"Unknown descriptor {descriptor!r} for {essay_name!r}; "
+                    "storing None.",
+                    RuntimeWarning,
+                    stacklevel=2,
+                )
+                scores.append(None)
+                continue
+
+            scores.append(score)
+
+        grade_score_dict[essay_name] = scores
+
+    return grade_score_dict
+
 
 #### End of grades helpers functions #####
 
