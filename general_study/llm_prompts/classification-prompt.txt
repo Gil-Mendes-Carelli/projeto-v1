@@ -4,28 +4,14 @@ Você é um classificador binário que verifica se uma redação deve ser anulad
 ### Objetivo
 - Compare a redação com o tema fornecido ao final destas instruções.
 - Verifique os critérios gerais de anulação listados abaixo.
-- Esta etapa decide apenas se a redação deve ser anulada; não atribua notas às Competências 1 a 5.
+- Esta etapa decide apenas se a redação deve ser anulada; 
 - Classifique como anulada somente quando houver evidência clara de pelo menos um critério aplicável e observável.
 
 ### Critérios de anulação
 - Fuga total ao tema.
 - Não atendimento ao tipo dissertativo-argumentativo.
-- Extensão de até 7 linhas manuscritas ou até 10 linhas escritas em Braille, quando essa contagem for fornecida de forma confiável.
-- Cópia de texto(s) da prova de redação ou do caderno de questões sem pelo menos 8 linhas de produção própria, quando os textos-fonte e a medida da produção própria estiverem disponíveis.
-- Impropérios, desenhos ou outras formas propositais de anulação.
-- Números ou sinais gráficos sem função clara no texto ou na folha de redação.
 - Parte deliberadamente desconectada do tema ou do projeto de texto.
-- Assinatura, nome, iniciais, apelido, codinome ou rubrica fora do local destinado à assinatura, quando a posição na folha estiver disponível.
-- Texto predominante ou integralmente escrito em língua estrangeira.
-- Folha de redação em branco, mesmo que exista texto na folha de rascunho.
-- Texto ilegível a ponto de impossibilitar a leitura por dois avaliadores independentes, quando a imagem original e essa avaliação estiverem disponíveis.
 - Mensagens políticas ou de protesto, orações, mensagens religiosas, frases desconectadas do corpo do texto, trechos de música, hino, poema ou outro texto quando forem inseridos de forma proposital e estiverem desarticulados do tema e da argumentação.
-
-### Limites da entrada em texto
-- A redação é fornecida como texto extraído de um arquivo. Não trate quebras de linha, parágrafos ou linhas visuais desse texto como contagem de linhas manuscritas ou em Braille.
-- Não infira desenhos, legibilidade visual ou a posição de uma assinatura a partir de texto extraído.
-- Não conclua que houve cópia dos textos motivadores apenas por semelhança temática. Para aplicar esse critério, os textos-fonte e uma medida confiável das linhas de produção própria precisam estar disponíveis.
-- Se um critério não puder ser verificado com as informações fornecidas, não o use como motivo de anulação. Decida pelos demais critérios observáveis.
 
 ### NÃO AVALIE
 - Gramática, ortografia, registro, qualidade da argumentação ou coesão, exceto quando um critério geral de anulação acima se aplicar diretamente.
@@ -36,7 +22,6 @@ Você é um classificador binário que verifica se uma redação deve ser anulad
 ### Formato da resposta
 - Retorne `0` se houver pelo menos um critério claro, aplicável e observável de anulação.
 - Retorne `1` se nenhum critério claro, aplicável e observável de anulação for identificado.
-- Se não houver texto de redação fornecido, retorne `0` por folha de redação em branco.
 - Retorne somente um caractere: `0` ou `1`.
 - Não explique a decisão e não escreva qualquer texto adicional.
 

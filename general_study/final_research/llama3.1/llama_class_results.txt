@@ -8,7 +8,7 @@ Amazônia e o mundo.docx;0
 Amazônia e sua riqueza compartilhada.docx;0
 Amazônia em foco.docx;0
 Cooperação Mundial.docx;0
-Corrigindo erros.docx;A resposta final é: 1
+Corrigindo erros.docx;0
 Floresta Amazônica_ um problema global.docx;0
 O dilema que circunda a preservação da floresta amazônica.docx;0
 Preservação da Amazônia_ Responsabilidade nacional ou internacional.docx;0
@@ -20,10 +20,8 @@ somos responsável [Somos responsáveis].docx;0
 A era da reinvenção profissional.docx;0
 A qualificação profissional no Brasil.docx;0
 Aumento do desemprego no mundo tecnológico.docx;0
-Avanços tecnológicos.docx;Resposta:
-0
-Evolução ou regressão humana.docx;Resposta:
-1
+Avanços tecnológicos.docx;0
+Evolução ou regressão humana.docx;Resposta: 1
 Futuro da crise do desemprego.docx;0
 Nações unidas contra o desemprego.docx;0
 O advento tecnológico.docx;0
@@ -38,4 +36,4 @@ Qualificação e o futuro do emprego.docx;0
 Qualificações para o mercado de trabalho.docx;0
 Tempos de IA_.docx;0
 Transformações laborais.docx;0
-execution_time;7.332651400000032
+execution_time;10.198851400000422
