@@ -2,8 +2,6 @@ import re
 from typing import Literal, cast
 
 Descriptor = Literal["A", "B", "C", "D", "E", "F"]
-Result = Descriptor | None
-
 DESCRIPTOR_MARKER_PATTERN: re.Pattern[str] = re.compile(
     r"\bDESCRITOR\b",
     re.IGNORECASE,
@@ -43,7 +41,3 @@ def extract_descriptor(answer: str) -> Descriptor | None:
 
     descriptor_value = exact_match.group(1).upper()
     return descriptor_value
-
-
-def is_valid_format(answer: str) -> Result:
-    return extract_descriptor(answer)
