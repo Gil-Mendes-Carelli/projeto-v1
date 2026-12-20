@@ -7,7 +7,6 @@ Amazônia deve ser preocupação da população brasileira.docx;1
 Amazônia e o mundo.docx;1
 Amazônia e sua riqueza compartilhada.docx;1
 Amazônia em foco.docx;1
-
 Cooperação Mundial.docx;1
 Corrigindo erros.docx;1
 Floresta Amazônica_ um problema global.docx;1
@@ -15,6 +14,7 @@ O dilema que circunda a preservação da floresta amazônica.docx;1
 Preservação da Amazônia_ Responsabilidade nacional ou internacional.docx;1
 Preservação do meio ambiente, um dever de todos.docx;1
 Problemas ambientais críticos.docx;1
+
 Pulmões limpos e estômagos vazios.docx;1
 Recentemente acompanhamos a grande repercussão.docx;1
 somos responsável [Somos responsáveis].docx;1
@@ -27,6 +27,7 @@ Aumento do desemprego no mundo tecnológico.docx;1
 Avanços tecnológicos.docx;0
 
 Evolução ou regressão humana.docx;1
+
 Futuro da crise do desemprego.docx;1
 
 Nações unidas contra o desemprego.docx;1
@@ -55,4 +56,4 @@ Tempos de IA_.docx;1
 
 Transformações laborais.docx;1
 
-execution_time;34.313622400000895
+execution_time;34.763911400001234

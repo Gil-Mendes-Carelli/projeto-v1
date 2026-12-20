@@ -1,14 +1,14 @@
 A Amazônia é nossa.docx;1
 A Caixa de Pandora Brasileira.docx;1
 A falsa posse sob [sobre] a natureza.docx;1
-Amazonas, um bem de todos nós.docx;1
-Amazonas.docx;0
+Amazonas, um bem de todos nós.docx;0
+Amazonas.docx;1
 Amazônia deve ser preocupação da população brasileira.docx;1
 Amazônia e o mundo.docx;1
 Amazônia e sua riqueza compartilhada.docx;1
 Amazônia em foco.docx;1
 Cooperação Mundial.docx;1
-Corrigindo erros.docx;0
+Corrigindo erros.docx;1
 Floresta Amazônica_ um problema global.docx;1
 O dilema que circunda a preservação da floresta amazônica.docx;1
 Preservação da Amazônia_ Responsabilidade nacional ou internacional.docx;1
@@ -36,4 +36,4 @@ Qualificação e o futuro do emprego.docx;1
 Qualificações para o mercado de trabalho.docx;1
 Tempos de IA_.docx;1
 Transformações laborais.docx;1
-execution_time;20.616489600000932
+execution_time;29.91266800000085
