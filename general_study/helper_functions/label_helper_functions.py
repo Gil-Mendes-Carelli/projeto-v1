@@ -50,7 +50,7 @@ def get_grade_lists_from_label_txt(
                 continue
             # print(grades)
             grades = json.loads(grades)
-            final_grade_dict[essay_name] = grades[-1]
+            final_grade_dict[essay_name] = grades
 
     return final_grade_dict
 
@@ -75,7 +75,7 @@ def get_final_grade_from_result_txt(
                     continue
                 # print(grades)
                 grades = json.loads(grades)
-                final_grade_dict[essay_name] = grades
+                final_grade_dict[essay_name] = grades[-1]
 
     return final_grade_dict
 
