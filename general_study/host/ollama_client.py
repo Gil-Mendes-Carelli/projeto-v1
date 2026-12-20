@@ -95,6 +95,7 @@ class OllamaClient(HostClient):
         self,
         model_name: str,
         messages: list[dict[str, str]],
+        think: bool | None = False,
         options: dict[str, float] | None = None,
     ) -> str:
         if options is None:
@@ -108,7 +109,7 @@ class OllamaClient(HostClient):
                 }
             )
             response = self._client.chat(
-                model=model_name, messages=messages, options=options
+                model=model_name, messages=messages, options=options, think=think
             )
             content = response.get("message", {}).get("content", "")
             log.info("Resposta recebida do modelo.")

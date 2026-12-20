@@ -36,4 +36,4 @@ Qualificação e o futuro do emprego.docx;1
 Qualificações para o mercado de trabalho.docx;1
 Tempos de IA_.docx;1
 Transformações laborais.docx;1
-execution_time;10.619827199989231
+execution_time;17.627321900001334

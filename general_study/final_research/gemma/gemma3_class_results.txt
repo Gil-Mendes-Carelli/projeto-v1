@@ -7,6 +7,7 @@ Amazônia deve ser preocupação da população brasileira.docx;1
 Amazônia e o mundo.docx;1
 Amazônia e sua riqueza compartilhada.docx;1
 Amazônia em foco.docx;1
+
 Cooperação Mundial.docx;1
 Corrigindo erros.docx;1
 Floresta Amazônica_ um problema global.docx;1
@@ -26,7 +27,6 @@ Aumento do desemprego no mundo tecnológico.docx;1
 Avanços tecnológicos.docx;0
 
 Evolução ou regressão humana.docx;1
-
 Futuro da crise do desemprego.docx;1
 
 Nações unidas contra o desemprego.docx;1
@@ -55,4 +55,4 @@ Tempos de IA_.docx;1
 
 Transformações laborais.docx;1
 
-execution_time;35.82055550000041
+execution_time;34.313622400000895

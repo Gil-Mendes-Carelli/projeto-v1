@@ -18,9 +18,10 @@ txt_logger = setup_txt_logger(__name__, log_file_path)
 @dataclass(slots=True)
 class ProcessFilesConfig:
     file_path: Path | None
-    model_name: str
+    model_name: str    
     client: HostClient
     system_role: str | None
+    think: bool = False
 
 
 def process_file(config: ProcessFilesConfig) -> str:
@@ -36,8 +37,9 @@ def process_file(config: ProcessFilesConfig) -> str:
         txt_logger.info({"variable": "text", "value": file_text})
 
         response: str = config.client.chat(
-            model_name=config.model_name,
+            model_name=config.model_name,            
             messages=messages,
+            think=config.think,
             options=config.client.model_parameter_config,  # Use the client's model parameter configs
         )
 
