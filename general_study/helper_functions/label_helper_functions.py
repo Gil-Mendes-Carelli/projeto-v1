@@ -2,6 +2,7 @@ import json
 import warnings
 from collections.abc import Mapping, Sequence
 from pathlib import Path
+from typing import cast
 from docx import Document
 from validation_functions import chat_validator as cv
 
@@ -114,7 +115,11 @@ def get_grade_lists_from_result_dir(
             line: str
             for line_number, line in enumerate(result_file, start=1):
                 answer: str = line.strip()
-                descriptor: cv.Descriptor | None = cv.extract_descriptor(answer)
+                descriptor: cv.Descriptor | None = (
+                    cast(cv.Descriptor, answer)
+                    if answer in GRADE_DESCRIPTOR_TO_SCORE
+                    else None
+                )
                 if descriptor is None:
                     warnings.warn(
                         f"No descriptor extracted from {file_path.name!r}, "
