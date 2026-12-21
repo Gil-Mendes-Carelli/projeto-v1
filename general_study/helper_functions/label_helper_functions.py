@@ -188,6 +188,34 @@ def get_classification_results_from_result_txt(
     return classification_results_dict
 
 
+def filter_invalid_classification_results(
+    human_grade_dict: Mapping[str, int],
+    raw_classification_results_dict: Mapping[str, str],
+) -> tuple[dict[str, int], dict[str, str], dict[str, str]]:
+    """Return filtered human grades, valid model results, and invalid results."""
+    invalid_classification_results_dict: dict[str, str] = {
+        essay_name: result
+        for essay_name, result in raw_classification_results_dict.items()
+        if result == "None"
+    }
+    filtered_human_grade_dict: dict[str, int] = {
+        essay_name: grade
+        for essay_name, grade in human_grade_dict.items()
+        if essay_name not in invalid_classification_results_dict
+    }
+    filtered_classification_results_dict: dict[str, str] = {
+        essay_name: result
+        for essay_name, result in raw_classification_results_dict.items()
+        if essay_name not in invalid_classification_results_dict
+    }
+
+    return (
+        filtered_human_grade_dict,
+        filtered_classification_results_dict,
+        invalid_classification_results_dict,
+    )
+
+
 #### End of classification helpers functions #####
 
 
