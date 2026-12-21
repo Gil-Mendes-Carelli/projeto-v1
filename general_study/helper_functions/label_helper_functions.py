@@ -4,6 +4,7 @@ from collections.abc import Mapping, Sequence
 from pathlib import Path
 from typing import cast
 from docx import Document
+from pyparsing import line
 from validation_functions import chat_validator as cv
 
 ##### Labels Helpers functions #####
@@ -170,15 +171,18 @@ def convert_grade_descriptors_to_scores(
 
 def get_classification_results_from_result_txt(
     file_path: Path, ignored_file_name: str = "execution_time"
-) -> dict[str, int]:
-    classification_results_dict: dict[str, int] = {}
+) -> dict[str, str]:
+    classification_results_dict: dict[str, str] = {}
     with file_path.open("r", encoding="utf-8-sig") as f:
         for line in f:
-            line = line.strip()
+            line: str = line.strip()
+            if not line:
+                continue
+            essay_name: str
+            result: str
             essay_name, result = line.rsplit(";", 1)
             if essay_name == ignored_file_name:
                 continue
-            result = json.loads(result)
             classification_results_dict[essay_name] = result
 
     return classification_results_dict
