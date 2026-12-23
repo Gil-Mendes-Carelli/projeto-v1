@@ -4910,3 +4910,1497 @@ Portanto, cabe ao MEC implementar nas escolas metodologias em que os estudantes 
     1
     ================================================================================
     
+================================================================================
+    [2026-12-23T17:26:24.356756+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:24.356756+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:24.356756+00:00]
+    Variable: text
+    Value:
+    A era da reinvenção profissional
+
+À medida que a humanidade se torna mais consciente em relação às novas mudanças provocadas em larga escala pelo desenvolvimento de novas tecnologias faz-se necessário que outras formas de reinvenção do trabalho sejam discutidas. Vivemos em um estágio crítico onde a mão de obra humana está ameaçada por suas próprias invenções, o que alguns especialistas chamam de revolução tecnológica.
+Dados oficiais sobre o número de desempregados no Brasil aponta um cenário alarmante, cerca de 12 milhões de desempregados. As modalidades de trabalho visam atualmente cada vez mais aderir à tecnologia automatizada, embora em grande parte não seja completamente, pois ainda se exige a presença de profissionais operando de forma parcial dividindo assim a força de trabalho, embora já existam "empresas 100% tecnológicas".
+Analisando de forma crítica podemos imaginar um futuro nada otimista para algumas profissões que certamente serão substituídas pelo trabalho inteligente das últimas invenções modernas. Espera-se que profissionais se adequem às novas tendências do mercado.
+No entanto, ainda é possível segundo especialistas que estudam o mercado reverter esse quadro com uma atitude simples, reinventar a educação. Para isso alguns passos podem ser adotados como exemplo estudar novas formas de negócios voltados para o futuro digital, se adequar à novas tecnologias de educação profissional, visando estar atualizado(a) e/ou capacitado(a) para um futuro no qual o mercado de trabalho será cada vez mais seletivo.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:24.746325+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:24.747326+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:24.749328+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:24.750329+00:00]
+    Variable: text
+    Value:
+    A qualificação profissional no Brasil
+
+Promulgada pela ONU em 1948, a Declaração Universal dos Direitos Humanos garante a todos os indivíduos o direito ao trabalho e ao bem-estar social. Conquanto, a o nível de qualificação profissional exigido atualmente impossibilita que essa essa parcela da população desfrute desse direito universal na prática. Nesse sentido, convém analisarmos as principais consequências de tal postura negligente para nossa sociedade.
+
+A educação é o fator principal no desenvolvimento de um país. No entanto, apesar de ocupar a nona posição na economia mundial, o Brasil possui um sistema de ensino público ineficiente, e o resultado desse contraste é claramente refletido na falta de qualificação profissional do povo brasileiro. De acordo com o IBGE (Instituto Brasileiro de Geografia e Estatística), 41,3% dos trabalhadores brasileiros são informais. Diante do exposto, fica evidente a exclusão social vivenciada pelos profissionais com baixa qualificação, visto que a seleção de perfis será mais criteriosa e baseada no conhecimento técnico, aumentando assim a concorrência no mercado de trabalho.
+
+Faz-se mister, ainda salientar a necessidade de promover melhorias no sistema de educação inclusiva do país. Nesse âmbito, as transformações no mercado de trabalho vem ocorrendo com mais velocidade graças ao rápido desenvolvimento tecnológico e científico. Logo, o profissional do futuro terá que aperfeiçoar seus conhecimentos, assim como saber manejar as novas tecnologias.
+
+Portanto, indubitavelmente, medidas são necessárias para resolver esse problema. O MEC deve investir em cursos profissionalizantes para pessoas desempregadas com o objetivo de auxiliar na inserção dessas no mercado de trabalho. Já o Ministério do Trabalho em parceria com as empresas deve fazer atualizações nós cursos já existentes de seus trabalhadores com o intuito de manter-los modernizados e presentes na utilização de novas tecnologias. Pois só assim como dizia Nelson Mandela: "a educação é a maior arma que se pode usar para mudar o mundo".
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:24.892813+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:24.892813+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:24.892813+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:24.892813+00:00]
+    Variable: text
+    Value:
+    Aumento do desemprego no mundo tecnológico
+
+O avanço da tecnologia e sua aplicação nas empresas em conjunto com as exigências de alta qualificação profissional no mercado de trabalho, têm resultado em um grande número de desempregados, o qual cresce a cada dia.
+Segundo os especialistas, o número de desempregados tende a aumentar progressivamente, podendo surgir em até 2050 uma nova classe de pessoas, a dos "inúteis" ou "não empregáveis". Um dos motivos dessa ocorrência é o desenvolvimento acelerado de robôs de inteligência artificial, que substituem milhares de trabalhadores. Diversas tarefas que antes eram realizadas por pessoas, hoje são feitas por equipamentos tecnológicos, os quais são mais lucrativos aos proprietários por sua eficiência e precisão.
+Com isso, as empresas estão exigindo um número cada vez maior de especialistas ligados à tecnologia, como desenvolvedores de softwares, cientistas e analistas de dados, capazes de controlar os novos equipamentos. O problema é que esse tipo de trabalho exige alta qualificação profissional, excluindo os trabalhadores simples, sem estudo completo e os recém-formados, sem experiência, que não conseguem oportunidades em um mercado saturado.
+É necessário que o governo invista na educação, para que as pessoas aprimorem seus estudos de forma a atender às novas exigências do mercado de trabalho e que a população também fique atenta à informação e procure se especializar no que está em alta. Por outro lado, cabe às empresas promoverem programas que visam o ingresso dos recém-formados e cursos de especialização para os funcionários interessados em continuar trabalhando, a fim de ajudar a conter o desemprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.032879+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.033880+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.034880+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.034880+00:00]
+    Variable: text
+    Value:
+    Avanços tecnológicos
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.106476+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.106476+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.108020+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.109021+00:00]
+    Variable: text
+    Value:
+    Futuro da crise do desemprego
+
+A Qualificação e o futuro do emprego estão cada vez mais preocupantes e eles são importantes para que nosso país saia dessa crise de desemprego, Cerca de 12 milhões de pessoas atualmente estão desempregadas, por isso que o futuro é tão preocupante para alguns.
+Por tanto é importante ressaltar que uma qualificação em alguma área e o ensino medio completo é essencial  para que a pessoa consiga um emprego, muitas vezes as empresas deixam de contratar o funcionário por conta de seu currículo não ter nenhuma qualificação.
+Atualmente a tecnologia é uma das ferramentas mais usadas, hoje em dia conseguimos fazer praticamente tudo com ela, porém o excesso dela pode ocasionar muitos problemas, um deles é a falta de emprego por conta de ser algo mais robotico e agil.
+Infelizmente em outros países esse método já foi adotado nos mercados e industrias, substituindo o funcionário por algo mais moderno que para o empregador daria menos gastos, esse avanço da tecnologia ainda está em andamento em nosso país.
+Portanto, podemos concluir que uma qualificação é muito importante nos dias atuais, e a questão do emprego, deveriam criar mais empregos para suportar o numero de população de desempregados e não substituir los por maquinas
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.212645+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.212645+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.212645+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.212645+00:00]
+    Variable: text
+    Value:
+    Nações unidas contra o desemprego
+
+O mercado de trabalho está sofrendo mudanças, e apesar de investimento em educação, não estão sendo elaboradas estratégias pra adaptar profissionais nesse a um novo cenário. Os jovens quase não tem noções sobre o novo mercado de trabalho voltado para setores tecnológicos deixando muitos a margem de uma boa qualidade de vida.
+Tal fato causa também decadência no índice de desenvolvimento dos países, como o Brasil que é tecnologicamente atrasado. Devido à extinção de profissões na troca da mão de obra humana pela máquina, é preciso buscar capacitação nos empregos que estão surgindo.
+No Brasil são ensinadas nas escolas apenas as disciplinas essenciais de forma arcaica sem esclarecimento sobre o perfil profissional através de professores pouco competentes. Isso acontece principalmente nas regiões mais carentes, o que leva os indivíduos entre outros fatores, não obterem boa formação escolar, recorrerem a sub empregos e não buscar qualificação.
+É necessário que os países, principalmente os menos desenvolvidos elaborem projetos de reestruturação em seus sistemas de educação, desenvolvendo ideias mutuamente entre seus aliados e associações de nações como o BRICS, investindo em pesquisa e intercâmbio de conhecimento para capacitar os jovens nas vagas mais demandadas, diminuindo o número de desempregados efetivamente.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.335067+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.335067+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.345358+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.345358+00:00]
+    Variable: text
+    Value:
+    O advento tecnológico
+
+As constantes mudanças tecnológicas que ocorrem no mundo surgem das necessidades organizacionais em maximizar a produção e reduzir recursos, a partir dessa demanda o surgimento de profissões que requerem conhecimentos básicos em tecnologia e o desaparecimento de outras é inevitável.
+Cabe salientar que na última década o vocábulo (digital) ganhou novos significados, se antes era sinônimo de TI, Tecnologia da Informação, na atualidade está relacionada com várias arias, por esse motivo trabalhadores cada vez mais familiarizados com a tecnologia sobressaem dentre os outros. É a constante informatização e automatização de empresas exigem profissionais cada vez mais capacitados e com formação específica.
+Por outro lado, pessoas que não foram educadas tecnologicamente, ou seja, não sabe usar um computador ou outros componentes básicos da era digital, ficarão para trás. Ascensorista era uma profissão que existia na primeira metade do século 20, operava elevadores os quais eram manuais, com o aparecimento dos primeiros elevadores automáticos em 1930 a profissão desapareceu.
+O investimento em educação e capacitação é uma boa estratégia para se manter no mercado de trabalho. A educação digital e primordial para vivermos em uma sociedade que se transforma a todo momento.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.457376+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.458379+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.461381+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.461381+00:00]
+    Variable: text
+    Value:
+    O emprego do futuro
+
+Atualmente, o desemprego atinge grande parte da população, principalmente os jovens, que não possuem a qualificação exigida pelo mercado de trabalho. Com o avanço da tecnologia, a maioria das tarefas são executadas por equipamentos eletrônicos. Assim, os postos de trabalho estão sendo substituídos por máquinas.
+As vagas disponíveis exigem qualificação profissional altíssima, qualificação que na maioria das vezes o jovem que acabou de sair do ensino médio não possui. Seja pela falta de oportunidade, seja pela falta de condições financeiras.
+Não obstante, em um mundo onde as mudanças estão cada vez mais rápidas, é essencial que a sociedade crie e aceite as novas dinâmicas de trabalho e fomente o desenvolvimento de outras habilidades.
+Um exemplo dessa nova dinâmica de trabalho são os motoristas e entregadores de aplicativo que vem ganhando cada vez mais adeptos e mais força.
+Assim, para seguir e manter a empregabilidade é necessário que as empresas em conjunto com a sociedade e o Estado quebrem paradigmas e ampliem opções de trabalho, desenvolvendo novas competências e habilidades.
+Nesse sentido, é necessário haver um incentivo por parte tanto do Estado quanto das grandes empresas em ensino, educação de jovens e adultos, desenvolvimento de habilidades, competências, modernização dos postos de trabalho, modernização das legislações trabalhistas a fim de que as vagas de emprego do futuro sejam preenchidas e o desemprego cai significativamente.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.572605+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.572605+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.572605+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.572605+00:00]
+    Variable: text
+    Value:
+    O futuro dos desempregados no Brasil
+
+Muito se discute o crescimento desenfreado do desemprego no Brasil, decorrência do aumento da força de trabalho e a preocupante substituição do serviço humano por máquinas.
+Registros apontam que o crescimento populacional afeta na criação de empregos para os recém chegados ao mercado de trabalho, fazendo com que essas pessoas procurem uma maneira mais fácil de ganhar na a vida, buscando suprir suas necessidades no crime.
+Ademais, a procura por emprego se torna ainda mais difícil por conta da crescente substituição do trabalho humano por máquinas e inovações tecnológicas. Futuramente as vagas só surgirão para quem tem uma alta qualificação, gerando um grande número de trabalhadores incapazes.
+Tendo em vista os argumentos apresentados, fica claro que essa situação não evidência uma solução de curto prazo. Cabe às instituições de ensino investir, de fato, em uma boa formação, inserindo pessoas qualificadas ao mercado de trabalho. E por fim, cabe à sociedade dar as mesmas oportunidades para todos e cuidar para que esse erro não se repita no futuro.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.726219+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.726219+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.730492+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.730492+00:00]
+    Variable: text
+    Value:
+    O progresso da tecnologia
+
+No decorrer dos séculos XVIII e XX, o mundo passou por três revoluções industriais, e atualmente, no século XXI, a quarta revolução industrial já acontece. As inovações tecnológicas proporcionadas por esse fenômeno impactam diversos setores como, saúde e agricultura, e a tendência é o mercado de trabalho aderir às novas tecnologias que estão sendo desenvolvidas. Entretanto, se os trabalhadores não acompanharem as modernizações, as oportunidades de emprego poderão se tornar escassas.
+Segundo dados do Instituto Brasileiro de Geografia e Estatística (IBGE), é importante destacar que o Brasil possuía uma taxa de desemprego de 11,2% no final de 2019, aproximadamente 12 milhões de pessoas. Contudo, existem setores com muita disponibilidade de vagas, como os de tecnologia, os quais exigem uma qualificação do candidato, sendo esse requisito, um fator desclassificatório para muitas pessoas que não possuem uma formação superior.
+Com o desenvolvimento da Inteligência Artificial (IA), muitas tarefas padronizadas que eram realizadas por serem humanos foram e estão sendo substituídas pelas máquinas inteligentes. Em oposição a isso, vários empregos surgiram, como e-commerce, marketing online e e-business, porém esses serviços não conseguem abranger a demanda de indivíduos descapacitados, pois as premissas principais desses ramos são a criatividade e capacitação para o uso da tecnologia. Sendo assim, as pessoas excluídas acabam recorrendo aos subempregos ou não conseguem trabalhar.
+Portanto, é primordial que o Estado faça adesão de medidas para amenizar a realidade atual. A fim de que os jovens possam ter conhecimento das transformações tecnológicas, é necessário que as escolas realizem trabalhos, palestras e projetos de vida relacionados às profissões atuais. Em adição a presença do Ministério da Educação e Cultura (MEC) é importante, para a implantação de disciplinas obrigatórias no componente curricular das escolas, como informática ou robótica, para que a juventude possa se integrar mais facilmente no mercado tecnológico. Já para a população adulta, o Governo deve garantir a existência de cursos gratuitos para a sociedade. Com essas ações, os trabalhadores poderão acompanhar as inovações da era e conquistar uma vaga de emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.894371+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.895388+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.896925+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.896925+00:00]
+    Variable: text
+    Value:
+    Os impasses do desemprego aliado às mudanças sociais.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.953342+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.953342+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.955342+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:25.955342+00:00]
+    Variable: text
+    Value:
+    Peão também é gente
+
+Desde a quarta Revolução Industrial, o mundo vem se curvando para uma perspectiva distópica em que as máquinas substituirão o trabalho dos homens e mulheres. Entretanto, o que acontece na contemporaneidade, é a atenção para as necessidades humanas no trabalho.
+Um dos marcos do meio trabalhista no século XXI, é o surgimento dos coachings. Inicialmente, uma área da psicologia que visa o treinamento do controle emocional do ser humano que atua como profissional. A presença desses psicólogos em empresas se tornou mais frequente, pois, é imprescindível que para que se atinja um nível qualificado de um serviço ou produto, é preciso enxergar o trabalhador como gente, contrariando o mesmo como sendo uma máquina de força bruta.
+Além disso, convém lembrar que ao longo dos processos de Revolução do Trabalho considera-se o mais eficiente, o Toyotismo, cujo a principal característica foi moldar a produção à demanda. Considerando isso como um modelo, o futuro do trabalho precisa modificar suas ocupações e legislações, para os diferentes perfis de profissionais dentro e fora do mercado.
+Pensando nisso, o governo, deve por meio do Ministério do Trabalho, criar políticas que atendam às urgências dos trabalhadores, que serão identificadas pelos psicólogos presentes, e posta em prática pelas autoridades responsáveis do meio. Deve também, finalizando, criar incentivos de pesquisa para que se tenha um futuro promissor e harmonioso em todos os ambientes de trabalho.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.081310+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.081310+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.081310+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.081310+00:00]
+    Variable: text
+    Value:
+    Procura-se futuro
+
+Em meio à chamada revolução tecnológica, os novos empregos que surgem requerem qualificação e especialização cada vez maiores. Isto denota uma preocupação tanto por parte dos estudantes, que não se sentem devidamente preparados para o mercado de trabalho, quanto de empresas as quais têm dificuldade para encontrar candidatos aptos a ocuparem cargos exigentes.
+Pois ainda que as escolas abordem diversos assuntos o sistema de ensino tradicional é incapaz de acompanhar as recentes exigências frente à automação do modo de produção, uma vez que mercado de trabalho está à procura de conhecimento prático e técnico. Segundo dados do Manpower Group, os empregadores reportam dificuldade em selecionar pessoas adequadas a vagas abertas. Enquanto isso, o sistema de ensino tradicional resiste em substituir o aprendizado generalizado pela iniciação técnica que dará o devido preparo ao estudante.
+Além disto a revolução tecnológica faz com que empresas necessitem buscar o aperfeiçoamento constante de seus empregados. Um estudo do Fórum Econômico Mundial mostra que, em grandes empresas, quase metade dos funcionários precisa passar por treinamento todos os anos. O desafio de manter uma produtividade cada vez maior exerce pressão sob uma população que já não sabe mais como se reinventar, sobrando para políticas públicas solucionar a defasagem, seja das instituições educacionais ou de mão de obra especializada.
+Com isso, concluímos que o ensino de caráter técnico-científico é fundamental para se criar indivíduos qualificados em meio ao futuro tecnológico e automatizado. Desse modo, o Governo deve dar início a políticas públicas que busquem revisar o preparo ofertado por instituições educacionais, aprovando medidas as quais configuram o ensino técnico como obrigatório no currículo escolar, enquanto medidas econômicas são aplicadas a fim de incitar o aumento da oferta e da procura por cursos técnicos.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.235436+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.235436+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.235436+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.235436+00:00]
+    Variable: text
+    Value:
+    Qualificação Coerente
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.290811+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.290811+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.290811+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.290811+00:00]
+    Variable: text
+    Value:
+    Qualificação e o futuro do emprego.
+
+Emprego é o que estrutura os cidadãos de uma sociedade, fornecendo um meio de sobrevivência. Porém com o aumento da qualificação profissional e a chegada da tecnologia no mercado de trabalho, a curto prazo terá um efeito negativo para os indivíduos da conjuntura social. Uma vez que, não há igualdade de oportunidades para todas as pessoas, ocasionado o desemprego.
+No filme "Tempos Modernos", de Charlie Chaplin, evidência uma perspectiva onde os operários tinham apenas uma função para desempenhar, contudo, se surgisse uma tecnologia que substituísse essa mão de obra, como consequência os trabalhadores ficariam desempregados. E com os avanços tecnológicos, o mercado de trabalho requisita uma maior capacitação profissional, logo, aqueles considerados menos qualificados ficam de fora dessa seleção, não existindo para eles uma estrutura social adequada que assegure que serão preparados para ter mais capacidade na profissão.
+Karl Marx e Fredrich Engels abordaram a temática dos meios de profissão, como exemplo, o capitalismo. Foi perceptível para eles que existe uma classe que domina e outra que é dominada, desse modo, não tem igualdade de oportunidades para as pessoas. Visto que, são classificados de acordo com a riqueza que possuem, dessa maneira, existe um abismo social, pois há aqueles que tem mais suporte para alcançar mais qualificação, enquanto, os pobres desprovidos disso encontram dificuldades para entrar nessa área competitiva que é o mercado de trabalho.
+Fatores como esses revelam a necessidade de melhorias sociais que se realizadas corretamente promoverá a longo prazo uma diminuição do desemprego, com qualidade e segurança. Portanto, deve haver mobilização de instituições privadas para financiar o investimento na construção de centros de qualificação profissional aos indivíduos que precisam dessa melhoria, assim, o Estado em conjunto com os componentes dele devem direcionar a geração de emprego para a sociedade, realizando concursos públicos que garantam estabilidade para o cidadão
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.438494+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.438494+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.438494+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.438494+00:00]
+    Variable: text
+    Value:
+    Qualificação será o futuro do emprego
+
+Hoje em dia a taxa de desemprego esta muito alta, isso é fato, mas não acho que seja realmente por falta de oportunidades, mas sim por falta de qualificação, existem muitos desempregados hoje, imagina futuramente! Parte da população hoje não possui ensino superior, o que ja é bem exigido, entre pessoas que tem ensino superior e pessoas que tem uma pós graduação, provavelmente vai contratar a pessoa que tem uma pós graduação.
+
+Agora vamos falar do futuro que nós espera. Estamos no século da tecnologia e inovação onde cada vez mais maquinas ocupam o lugar de alguém, não só por falta de qualificação, mas também pela substituição de pessoas por maquinas. Também acho importante destacar que isso não so por deixar uma pessoa desempregada mas também faz com que á a empresa economise dinheiro e tempo, sendo assim possa produzir mais.
+
+Para finalizar acho importante dizer então que futuramente sem qualificação, o desemprego tenha uma taxa bem mais elevada que atualmente. Espero que as pessoas dê mais valor para os estudos, já que atualmente a taxa de jovens sem estudos é bem alta.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.545650+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.545650+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.545650+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.545650+00:00]
+    Variable: text
+    Value:
+    Qualificações para o mercado de trabalho
+
+Anos após anos uma vaga de emprego demandar cada vez mais qualificações do empregado, que na maioria das vezes concluíram o curso superior e são incapazes de trabalha nesse ramo e optam por um emprego informal. Esse fenômeno ocorre porque o mercado de trabalho se modifica constantemente de maneira que algumas profissões são extintas pois são ocupadas por maquinas.
+
+No filme "Estrelas além do Tempo", de 2016, contar a história de três calculadoras humanas que eram muito requisitadas por centros de pesquisa antes dos surgimentos das modernas calculadoras eletrônicas e dos computadores. No longa-metragem, vemos a personagem Dorothy Vougham que ao saber que a Nasa tinha comprado um novo computador que fazia 24mil cálculos por segundo, o que colocava seu emprego em risco, Dorothy resolveu aprender a programar esse mesmo computador e ensinar suas companheiras.
+
+No mercado de trabalho e é necessário está sempre se adaptando pois ele e instável fazendo com que algumas profissões sumam enquanto novas apareçam como gestores de mídias sociais.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.693423+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.693423+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.693423+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.693423+00:00]
+    Variable: text
+    Value:
+    Tempos de IA
+
+Em "Tempos modernos", Chaplin nos apresenta um trabalhador fabril que em seu repetitivo trabalho quase se funde a máquina. Hoje quase um século após o filme as transformações no mundo do trabalho dispensam esse trabalhador que realiza funções de máquina. Estamos agora diante da quarta revolução industrial marcada pela presença da IA (inteligência artificial) essa agora de máquinas cumprindo papéis humanos. Esse momento novo em nossa história nos coloca frente à questão: como valorizar o humano na era da inteligência artificial?
+Observar como está a saúde do mercado de trabalho é um bom ponto de partida para analisar o nosso momento social uma vez que a sociedade e o mundo do trabalho estão fortemente ligados. Neste sentido o que observarmos é uma redução cada faz maior dos postos de trabalho e no âmbito social um aumento populacional enorme tornando portanto o mercado mais competitivo onde muitos lutam por poucas vagas. Cada vez mais o mercado busca pelo trabalho especializado que exigem graduação isso já no presente momento, a tendência com a implementação da inteligência artificial é uma exigência ainda maior em um mundo que já passou a muito a casa dos 7 bilhões de habitantes.
+Os países em desenvolvimento e os subdesenvolvidos que não dispõem de uma população qualificada devem ser os maiores atingidos e podem ver no longo prazo uma precarização do trabalho e um empobrecimento geral. Em países desenvolvidos como a Alemanha por exemplo a indústria automobilística já automatizou todas as suas montadoras, o trabalho humano no setor produtivo não é mais necessário restando apenas as funções gerências e administrativas que no futuro com a implantação da IA também farão a mão-de-obra humana dispensável em muitos casos.
+É necessário pensar o futuro, preparar a sociedade para as mudanças. É fundamental investir pesado em educação da base a pesquisa nossos governantes devem entender que educação não é um gasto é um investimento para o futuro. Nenhuma grande potência nasceu sem investimento em educação. Uma nova distribuição da riqueza também deve ser pensada pois já observamos o crescimento do número de pessoas acima de sessenta anos além disso a o fato de que mesmo no melhor cenário econômico será impossível empregar a todos no futuro. Nesse cenário a concentração de renda pode aumentar sendo necessário mecanismos que redistribuam a riqueza. Muito ainda será pensado e dito sobre a revolução da IA a única certeza é a necessidade de valorizar sobre tudo a vida humana e que está não seja descartável como as máquinas que consideramos ultrapassadas.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.877951+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.877951+00:00]
+    Variable: model name
+    Value:
+    llama3.1:8b
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.877951+00:00]
+    Variable: config.system_role
+    Value:
+    FUNÇÃO:
+Você atua exclusivamente como um classificador binário de aderência temática e formato de texto.
+
+OBJETIVO:
+Decidir se a redação está relacionada ao tema proposto e se o texto está no formato  dissertativo-argumentativo.
+
+TAREFA:
+- Leia o TEXTO DA REDAÇÃO.
+- Compare com o TEMA.
+- Avalie se o texto aborda o tema de forma relevante, coerente e consistente.
+- Avalie a aderência ao tema, sem considerar gramática, ortografia, estrutura ou estilo.
+- Avalie se o texto está no formato  dissertativo-argumentativo.
+
+
+CRITÉRIO ÚNICO:
+- Se o texto aborda o tema → NÃO FOGE DO TEMA
+- Se o texto não aborda o tema OU nao é um texto argumentativo-dissertativo → FOGE DO TEMA
+
+RESTRIÇÕES ABSOLUTAS:
+- NÃO avalie gramática, ortografia, estrutura ou qualidade textual.
+- NÃO explique sua decisão.
+- NÃO escreva palavras.
+- NÃO escreva frases.
+- NÃO escreva números além dos permitidos.
+
+SAÍDA PERMITIDA (ESCOLHA APENAS UMA):
+- 1 → NÃO FOGE DO TEMA
+- 0 → FOGE DO TEMA OU NÃO É UMA DISSERTAÇÃO
+
+QUALQUER SAÍDA DIFERENTE DE 0 OU 1 É INCORRETA.
+
+CONDIÇÃO DE RESPOSTA:
+- Se a entrada contiver apenas o tema ou começar com "Tema da Redação", NÃO RESPONDA.
+- Responda SOMENTE quando houver um texto completo de redação.
+- Não explique a decisão e não escreva qualquer texto adicional.
+
+---
+
+O número de pessoas desempregadas no mundo deve aumentar este ano para 190,5 milhões, embora o subemprego afete mais do que o dobro de pessoas, de acordo com um relatório da Organização Internacional do Trabalho (OIT) publicado no dia 20 de janeiro passado. O problema decorre do fato de a força de trabalho aumentar (proporcionalmente ao crescimento da população) e não estarem sendo criados empregos suficientes para absorver os recém-chegados ao mercado de trabalho. "Para milhões de pessoas comuns, é cada vez mais difícil construir uma vida melhor graças ao trabalho", disse o diretor-geral da OIT, Guy Ryder, na entrevista coletiva em que apresentou o relatório. 
+
+Não bastasse isso, o Fórum Econômico Mundial já havia divulgado um estudo que afirma que, em 2025, mais da metade das tarefas executadas em ambiente de trabalho serão feitas por equipamentos eletrônicos. Hoje, essas máquinas já fazem 29% de todas as tarefas desempenhadas nas empresas. Com o avanço da inteligência artificial, os seres humanos acabarão sendo substituídos na maioria dos trabalhos existentes. Mesmo que novas profissões venham a surgir, nem todos conseguirão se reinventar e se qualificar para essas funções de caráter científico e tecnológico.
+
+As vagas que surgirão são para profissionais com qualificação muito alta. As empresas vão demandar, cada vez mais, cientistas de dados, analistas de dados, desenvolvedores de softwares e aplicativos, além de especialistas em e-commerce e mídias sociais — funções totalmente ligadas à tecnologia. Yuval Noah Harari, professor da Universidade Hebraica de Jerusalém e autor do livro Sapiens - Uma Breve História da Humanidade, comenta sobre uma nova classe de pessoas que deve surgir até 2050: a dos inúteis. "São pessoas que não estarão apenas desempregadas, mas que não serão empregáveis", diz o historiador.
+
+A redação será escrita a partir do cenário delineado por essas constatações, em formato dissertativo argumentativo sobre o tema Qualificação e o futuro do emprego.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:26.877951+00:00]
+    Variable: text
+    Value:
+    Transformações laborais
+
+A noção de emprego, com remuneração e direitos, foi moldada a partir da Revolução Industrial inglesa. Boa parte das mudanças, inerentes a esse período histórico, deveram-se à criação das primeiras máquinas que substituíram milhares de trabalhadores, fazendo-os ficar sem empregos ou a trabalharem de forma insalubre e mal remunerada.
+Atualmente o mundo passa pela quarta Revolução Industrial, responsável por mudar as relações humanas profundamente, por meio da alta tecnologia. Porém ainda são poucos países que conseguem conciliar as mudanças causadas pela inconstante era cibernética.
+Existem no Brasil, mais de 11 milhões de desempregados, que veem seus postos de emprego serem preenchidos por robôs - mais baratos e eficientes para as empresas. Esse cenário tende a piorar, e em algumas profissões poderão tornar-se obsoletas devido à escassez de demanda por meio das empresas. Em contrapartida atividades voltadas para o desenvolvimento e aperfeiçoamento de softwares, bem como as que exigem o uso da criatividade humana, serão mais requisitadas, tendo em vista que os computadores apenas aprendem soluções, não sendo capazes de criar novas.
+Portanto, cabe ao MEC implementar nas escolas metodologias em que os estudantes ganham cada vez mais conhecimento acerca do funcionamento do mundo tecnológico e laboral. Aperfeiçoando o ensino, tornando-o cada vez mais moderno, instrutivo e instigante aos interessados. Então o Brasil terá profissionais capacitados, preparados desde cedo para os diversos cenários que o futuro possa vir a apresentar.
+
+    ================================================================================
+    
+================================================================================
+    [2026-12-23T17:26:27.023096+00:00]
+    Variable: response
+    Value:
+    1
+    ================================================================================
+    
