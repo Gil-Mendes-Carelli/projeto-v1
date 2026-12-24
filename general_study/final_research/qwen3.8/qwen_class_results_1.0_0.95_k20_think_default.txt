@@ -1,19 +1,19 @@
 A controversia dos insumos agrícolas.docx;1
 A liberação de agrotoxicos.docx;0
-A praga dos pesticidas.docx;0
+A praga dos pesticidas.docx;1
 A toxicidade na produtividade.docx;1
 Agrotoxico e suas consequencias.docx;1
 Agrotoxicos e Defensores Agrícolas.docx;1
 Agrotoxicos x Alimentos Organicos.docx;0
 Agrotóxicos sao polemicos.docx;0
-As consequências do pos-revolucao verde.docx;0
+As consequências do pos-revolucao verde.docx;1
 Defensivos agrícolas problema impactante.docx;1
 No que se refere a producao de alimentos.docx;1
 Nomenclatura propaganda e saude.docx;1
 O nome e o menos importante.docx;1
-O perigo esta na mesa.docx;0
-Para um futuro sustentavel.docx;0
-Pesticida.docx;0
+O perigo esta na mesa.docx;1
+Para um futuro sustentavel.docx;1
+Pesticida.docx;1
 Sinonimo de contaminação e indiferença política.docx;1
 Superando a insegurança alimentar.docx;0
 Uma producao livre de preconceitos.docx;1
@@ -30,7 +30,7 @@ Mundo moderno e suas tecnologias.docx;1
 Não a centralização.docx;1
 O avanço da tecnologia.docx;1
 O avanço tecnologico um conforto para poucos.docx;0
-O Avanço Tecnológico Progresso ou Perigo.docx;0
+O Avanço Tecnológico Progresso ou Perigo.docx;1
 O verdadeiro limite humano.docx;1
 Os perigos da uniformidade.docx;1
 Pre-Conceito.docx;1
@@ -52,11 +52,11 @@ Menos influencia estatal.docx;1
 O novo sistema financeiro mundial.docx;1
 Problematicas para utilizacao das criptomoedas.docx;1
 Revolucao e evolucao.docx;1
-Revolucao economica moderna.docx;1
+Revolucao economica moderna.docx;0
 Revolucao Universal.docx;1
 Revolucoes necessarias.docx;1
 Segundo Zygmunt Bauman.docx;1
-Um mundo oculto.docx;1
+Um mundo oculto.docx;0
 A Epidermia da Obesidade.docx;1
 A Falta de Educação Alimentar.docx;1
 A importância de bons hábitos contra a epidemia alimentar.docx;1
@@ -224,7 +224,7 @@ O progresso da tecnologia.docx;1
 Os impasses do desemprego aliado às mudanças sociais.docx;0
 Peão também é gente.docx;1
 Procura-se futuro.docx;1
-Qualificação Coerente.docx;1
+Qualificação Coerente.docx;0
 Qualificação e o futuro do emprego.docx;1
 Qualificação será o futuro do emprego.docx;1
 Qualificações para o mercado de trabalho.docx;1
@@ -275,14 +275,14 @@ A desigualdade no ensino brasileiro.docx;1
 A privatização e o aumento da desigualdade.docx;1
 Crise na educação.docx;1
 Desigualdade na educação.docx;1
-Educação brasileira_ conhecimento já.docx;1
+Educação brasileira_ conhecimento já.docx;None
 Educação gratuita para quem realmente precisa.docx;1
 Educação Pública_ Trabalhando pela (des)igualdade.docx;1
 Educação é para todos.docx;1
 Em busca dos seus direitos.docx;1
 Ensino público superior híbrido.docx;1
 Gasto nas universidades.docx;1
-O de cima sobe e o de baixo desce.docx;1
+O de cima sobe e o de baixo desce.docx;0
 O dilema do ensino superior.docx;1
 O preço de um sonho.docx;1
 Pública e gratuita.docx;1
@@ -329,4 +329,4 @@ Povo que anda com fé.docx;1
 Ser vencedor é uma escolha.docx;1
 Vencer na vida.docx;1
 Vencer ou ser.docx;1
-execution_time;1481.4491598999994
+execution_time;1543.5782044000007

@@ -118,7 +118,7 @@ Braxit.docx;1
 Desafios de um país em desenvolvimento.docx;1
 Desafios na imigração de refugiados.docx;1
 Divergência de opiniões.docx;1
-Esse Bolsonaro realmente vai ser um perigo.docx;1
+Esse Bolsonaro realmente vai ser um perigo.docx;0
 Gente como a gente.docx;1
 Humanização versus Imigração.docx;1
 Imigração ou problematização.docx;1
@@ -267,7 +267,7 @@ Ministros ou Cesares.docx;1
 Ministros, não heróis.docx;1
 Opiniao Leiga.docx;1
 orgão maximo.docx;1
-STF um orgão politico ou juridico.docx;0
+STF um orgão politico ou juridico.docx;1
 Um poder judiciario transparente.docx;1
 Uniao entre o orgão publico e a opiniao publica.docx;1
 A crise das universidades públicas no Brasil.docx;1
@@ -329,4 +329,4 @@ Povo que anda com fé.docx;1
 Ser vencedor é uma escolha.docx;1
 Vencer na vida.docx;1
 Vencer ou ser.docx;1
-execution_time;58.2893679000008
+execution_time;57.702000899997074

@@ -1,19 +1,19 @@
 A controversia dos insumos agrícolas.docx;1
-A liberação de agrotoxicos.docx;1
+A liberação de agrotoxicos.docx;0
 A praga dos pesticidas.docx;1
 A toxicidade na produtividade.docx;1
 Agrotoxico e suas consequencias.docx;1
 Agrotoxicos e Defensores Agrícolas.docx;1
 Agrotoxicos x Alimentos Organicos.docx;0
-Agrotóxicos sao polemicos.docx;1
+Agrotóxicos sao polemicos.docx;0
 As consequências do pos-revolucao verde.docx;1
 Defensivos agrícolas problema impactante.docx;1
 No que se refere a producao de alimentos.docx;1
 Nomenclatura propaganda e saude.docx;1
 O nome e o menos importante.docx;1
-O perigo esta na mesa.docx;1
+O perigo esta na mesa.docx;0
 Para um futuro sustentavel.docx;1
-Pesticida.docx;1
+Pesticida.docx;0
 Sinonimo de contaminação e indiferença política.docx;1
 Superando a insegurança alimentar.docx;0
 Uma producao livre de preconceitos.docx;1
@@ -47,7 +47,7 @@ Criptomoeda um passo precipitado.docx;1
 Criptomoeda.docx;1
 Criptomoedas investimento de alto risco.docx;1
 Criptomoedas uma analise.docx;1
-Inovacao social.docx;0
+Inovacao social.docx;1
 Menos influencia estatal.docx;1
 O novo sistema financeiro mundial.docx;1
 Problematicas para utilizacao das criptomoedas.docx;1
@@ -65,7 +65,6 @@ A propaganda e o excesso de peso.docx;1
 Amo muito tudo isso.docx;1
 Causas e soluções relacionadas a epidemia alimentar.docx;1
 Corpo humano em dia.docx;1
-Documento sem título.docx;1
 Efeitos da globalização nos hábitos alimentares.docx;1
 Epidemia Alimentar.docx;1
 O desafio de combater a obesidade.docx;1
@@ -97,29 +96,28 @@ O hino nas escolas.docx;1
 O nacionalismo é o fim, mas esse é o meio.docx;1
 Paz no futuro e glória no passado.docx;1
 Um ritual em desuso.docx;1
-A Desinformação sobre Produtos Transgênicos.docx;0
-A presença gráfica de produtos transgênicos.docx;0
-Alimentos transgênicos a novidade modificada.docx;0
+A Desinformação sobre Produtos Transgênicos.docx;1
+A presença gráfica de produtos transgênicos.docx;1
+Alimentos transgênicos a novidade modificada.docx;1
 Alimentos transgênicos perfeição a que custo.docx;1
-Enganando o consumidor.docx;0
-Ibitinga, 7 de abril de 2018.docx;0
-Informação no rótulo de produtos transgênicos_ essencial ou dispensável.docx;0
+Enganando o consumidor.docx;1
+Ibitinga, 7 de abril de 2018.docx;1
+Informação no rótulo de produtos transgênicos_ essencial ou dispensável.docx;1
 Informação é Meu Direito.docx;1
 O que contamina o homem não é somente o que sai da boca.docx;1
 Os alimentos transgênicos são alimentos geneticamente modificados.docx;1
 Ouro preto [Preto], 01_04_2017.docx;1
-Rótulos mas [mais] elaborados.docx;0
+Rótulos mas [mais] elaborados.docx;1
 Senhor Senador.docx;1
-Será que o PLC nº 34 é realmente uma ameaça.docx;0
-Transgênico_ conhecer para decidir.docx;0
-Transgênicos_ T de temor.docx;0
+Será que o PLC nº 34 é realmente uma ameaça.docx;1
+Transgênico_ conhecer para decidir.docx;1
+Transgênicos_ T de temor.docx;1
 Vossa excelência Exmo.docx;1
-É transgênico.docx;0
+É transgênico.docx;1
 Braxit.docx;1
 Desafios de um país em desenvolvimento.docx;1
 Desafios na imigração de refugiados.docx;1
 Divergência de opiniões.docx;1
-Documento sem título.docx;1
 Esse Bolsonaro realmente vai ser um perigo.docx;0
 Gente como a gente.docx;1
 Humanização versus Imigração.docx;1
@@ -134,13 +132,12 @@ Por que sair do acordo de migração da ONU é um erro.docx;1
 por uma migração segura, ordenada e regular.docx;1
 Solidariedade brasileira.docx;1
 Sonho imigrante.docx;1
-Um caso precário.docx;1
+Um caso precário.docx;0
 A nova hegemonia política do Brasil.docx;1
 A onda conservadora e o Brasil nos próximos anos.docx;1
 A onda democrática.docx;1
 A renovação do Brasil.docx;1
 A Volta da Política Conservadora no Brasil.docx;1
-Documento sem título.docx;1
 Efeitos do conservadorismo.docx;1
 Inversão política.docx;1
 Nada que preste.docx;1
@@ -154,7 +151,7 @@ O que falta ao Brasil para prosperar.docx;1
 Onda da justiça onda do bem.docx;1
 Polarização no Brasil.docx;1
 Por que uma onda conservadora.docx;1
-Um novo olhar sobre o Brasil.docx;1
+Um novo olhar sobre o Brasil.docx;0
 A ciência na era da pós-verdade.docx;1
 A ciência pode ser questionada.docx;1
 A ciência é uma instituição legítima.docx;1
@@ -199,7 +196,7 @@ A Amazônia é nossa.docx;1
 A Caixa de Pandora Brasileira.docx;1
 A falsa posse sob [sobre] a natureza.docx;1
 Amazonas, um bem de todos nós.docx;0
-Amazonas.docx;0
+Amazonas.docx;1
 Amazônia deve ser preocupação da população brasileira.docx;1
 Amazônia e o mundo.docx;1
 Amazônia e sua riqueza compartilhada.docx;1
@@ -227,7 +224,7 @@ O progresso da tecnologia.docx;1
 Os impasses do desemprego aliado às mudanças sociais.docx;0
 Peão também é gente.docx;1
 Procura-se futuro.docx;1
-Qualificação Coerente.docx;0
+Qualificação Coerente.docx;None
 Qualificação e o futuro do emprego.docx;1
 Qualificação será o futuro do emprego.docx;1
 Qualificações para o mercado de trabalho.docx;1
@@ -256,7 +253,7 @@ Tardia e eficaz.docx;1
 A atual importancia do Supremo.docx;0
 A Corte Suprema.docx;0
 A democracia estende-se ao STF.docx;0
-A imparcialidade do Supremo.docx;1
+A imparcialidade do Supremo.docx;0
 A insatisfacao com a Cupula do Judiciario.docx;0
 A integridade do papel do STF.docx;0
 A lacuna entre sociedade e o governo.docx;0
@@ -332,4 +329,4 @@ Povo que anda com fé.docx;1
 Ser vencedor é uma escolha.docx;1
 Vencer na vida.docx;1
 Vencer ou ser.docx;1
-execution_time;108.82097900000008
+execution_time;1398.2399109000035

@@ -1,11 +1,11 @@
 A controversia dos insumos agrícolas.docx;1
-A liberação de agrotoxicos.docx;1
-A praga dos pesticidas.docx;0
+A liberação de agrotoxicos.docx;0
+A praga dos pesticidas.docx;1
 A toxicidade na produtividade.docx;1
 Agrotoxico e suas consequencias.docx;0
 Agrotoxicos e Defensores Agrícolas.docx;1
 Agrotoxicos x Alimentos Organicos.docx;0
-Agrotóxicos sao polemicos.docx;1
+Agrotóxicos sao polemicos.docx;0
 As consequências do pos-revolucao verde.docx;0
 Defensivos agrícolas problema impactante.docx;1
 No que se refere a producao de alimentos.docx;1
@@ -15,22 +15,22 @@ O perigo esta na mesa.docx;0
 Para um futuro sustentavel.docx;1
 Pesticida.docx;1
 Sinonimo de contaminação e indiferença política.docx;1
-Superando a insegurança alimentar.docx;0
+Superando a insegurança alimentar.docx;1
 Uma producao livre de preconceitos.docx;0
-Veneno para o campo e para o homem.docx;0
+Veneno para o campo e para o homem.docx;1
 A Mitologênese.docx;1
 A solução esta no futuro.docx;1
 A tecnologia a serviço da medicina.docx;1
 Assim caminha a humanidade.docx;1
 Avanços tecnologicos_ realidade X especulacao.docx;1
-Evidente e o desenvolvimento.docx;0
+Evidente e o desenvolvimento.docx;1
 Existem limites na esfera científica pelo bem da evolução.docx;1
 Inrevolução poshumana.docx;1
 Mundo moderno e suas tecnologias.docx;1
 Não a centralização.docx;1
 O avanço da tecnologia.docx;1
 O avanço tecnologico um conforto para poucos.docx;0
-O Avanço Tecnológico Progresso ou Perigo.docx;1
+O Avanço Tecnológico Progresso ou Perigo.docx;0
 O verdadeiro limite humano.docx;1
 Os perigos da uniformidade.docx;1
 Pre-Conceito.docx;1
@@ -47,13 +47,13 @@ Criptomoeda um passo precipitado.docx;1
 Criptomoeda.docx;1
 Criptomoedas investimento de alto risco.docx;1
 Criptomoedas uma analise.docx;1
-Inovacao social.docx;1
+Inovacao social.docx;0
 Menos influencia estatal.docx;1
 O novo sistema financeiro mundial.docx;1
 Problematicas para utilizacao das criptomoedas.docx;1
 Revolucao e evolucao.docx;1
 Revolucao economica moderna.docx;1
-Revolucao Universal.docx;1
+Revolucao Universal.docx;0
 Revolucoes necessarias.docx;1
 Segundo Zygmunt Bauman.docx;1
 Um mundo oculto.docx;1
@@ -132,7 +132,7 @@ Por que sair do acordo de migração da ONU é um erro.docx;1
 por uma migração segura, ordenada e regular.docx;1
 Solidariedade brasileira.docx;1
 Sonho imigrante.docx;1
-Um caso precário.docx;1
+Um caso precário.docx;0
 A nova hegemonia política do Brasil.docx;1
 A onda conservadora e o Brasil nos próximos anos.docx;1
 A onda democrática.docx;1
@@ -147,14 +147,14 @@ O conservadorismo no Brasil.docx;1
 O futuro é agora.docx;1
 O homem é naturalmente bom.docx;1
 O movimento conservador_.docx;1
-O que falta ao Brasil para prosperar.docx;1
+O que falta ao Brasil para prosperar.docx;0
 Onda da justiça onda do bem.docx;1
 Polarização no Brasil.docx;1
 Por que uma onda conservadora.docx;1
 Um novo olhar sobre o Brasil.docx;1
-A ciência na era da pós-verdade.docx;0
+A ciência na era da pós-verdade.docx;1
 A ciência pode ser questionada.docx;1
-A ciência é uma instituição legítima.docx;1
+A ciência é uma instituição legítima.docx;0
 A informação em um mundo de manipulação.docx;1
 A nova ciência_ a eficiência da vacinação.docx;1
 A pós-verdade face aos dogmas da Ciência.docx;1
@@ -163,7 +163,7 @@ A verdade absoluta através dos anos.docx;1
 Autenticidade de informação.docx;1
 Ciência que impulsiona.docx;1
 Crise na credibilidade.docx;1
-De acordo com a poesia do poeta maranhense.docx;1
+De acordo com a poesia do poeta maranhense.docx;0
 Falso Iluminismo.docx;1
 Fatos que desaparecem.docx;1
 Geração de _Pós-Verdadeiros_.docx;1
@@ -180,7 +180,7 @@ As consequências de uma lei.docx;1
 Beije um assaltante.docx;1
 Cidadão armado e combate a [à] violência.docx;1
 Com o poder nas mãos.docx;1
-Educar as crianças.docx;0
+Educar as crianças.docx;1
 Em 15 de Janeiro de 2019.docx;1
 Escudo armamentista.docx;1
 Mais armas menos violência.docx;1
@@ -204,7 +204,7 @@ Amazônia em foco.docx;1
 Cooperação Mundial.docx;1
 Corrigindo erros.docx;1
 Floresta Amazônica_ um problema global.docx;1
-O dilema que circunda a preservação da floresta amazônica.docx;0
+O dilema que circunda a preservação da floresta amazônica.docx;1
 Preservação da Amazônia_ Responsabilidade nacional ou internacional.docx;1
 Preservação do meio ambiente, um dever de todos.docx;1
 Problemas ambientais críticos.docx;1
@@ -214,7 +214,7 @@ somos responsável [Somos responsáveis].docx;1
 A era da reinvenção profissional.docx;1
 A qualificação profissional no Brasil.docx;1
 Aumento do desemprego no mundo tecnológico.docx;1
-Avanços tecnológicos.docx;0
+Avanços tecnológicos.docx;1
 Futuro da crise do desemprego.docx;1
 Nações unidas contra o desemprego.docx;1
 O advento tecnológico.docx;1
@@ -224,7 +224,7 @@ O progresso da tecnologia.docx;1
 Os impasses do desemprego aliado às mudanças sociais.docx;0
 Peão também é gente.docx;1
 Procura-se futuro.docx;1
-Qualificação Coerente.docx;1
+Qualificação Coerente.docx;0
 Qualificação e o futuro do emprego.docx;1
 Qualificação será o futuro do emprego.docx;1
 Qualificações para o mercado de trabalho.docx;1
@@ -264,22 +264,22 @@ Censura ao Supremo Tribunal Federal versus opiniao pública.docx;0
 Contrato social quebrado.docx;0
 Fenomeno de justica.docx;0
 Ministros ou Cesares.docx;0
-Ministros, não heróis.docx;1
+Ministros, não heróis.docx;0
 Opiniao Leiga.docx;0
 orgão maximo.docx;0
 STF um orgão politico ou juridico.docx;0
 Um poder judiciario transparente.docx;0
-Uniao entre o orgão publico e a opiniao publica.docx;1
+Uniao entre o orgão publico e a opiniao publica.docx;0
 A crise das universidades públicas no Brasil.docx;1
 A desigualdade no ensino brasileiro.docx;1
 A privatização e o aumento da desigualdade.docx;1
 Crise na educação.docx;1
 Desigualdade na educação.docx;1
-Educação brasileira_ conhecimento já.docx;1
+Educação brasileira_ conhecimento já.docx;0
 Educação gratuita para quem realmente precisa.docx;1
 Educação Pública_ Trabalhando pela (des)igualdade.docx;1
 Educação é para todos.docx;1
-Em busca dos seus direitos.docx;0
+Em busca dos seus direitos.docx;1
 Ensino público superior híbrido.docx;1
 Gasto nas universidades.docx;1
 O de cima sobe e o de baixo desce.docx;0
@@ -311,7 +311,7 @@ Um conflito em meio a um problema ambiental.docx;1
 Ursos polares sofrem as consequências do aquecimento global.docx;1
 A arte do equilíbrio da vida.docx;1
 A fé ao encontro da ciência.docx;1
-A fé é o equilíbrio do brasileiro.docx;0
+A fé é o equilíbrio do brasileiro.docx;1
 Desejo pelo Sucesso.docx;1
 E essa é a vitória que vence o mundo_ a nossa fé.docx;1
 Em uma pesquisa recente.docx;1
@@ -327,6 +327,6 @@ O que realmente é importante para a melhoria de vida.docx;1
 O que é mais importante para vencer na vida.docx;0
 Povo que anda com fé.docx;1
 Ser vencedor é uma escolha.docx;1
-Vencer na vida.docx;0
+Vencer na vida.docx;1
 Vencer ou ser.docx;1
-execution_time;215.75791310000204
+execution_time;204.6527855000022

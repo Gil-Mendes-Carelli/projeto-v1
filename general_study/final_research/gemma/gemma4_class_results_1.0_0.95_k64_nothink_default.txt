@@ -101,14 +101,14 @@ A presença gráfica de produtos transgênicos.docx;0
 Alimentos transgênicos a novidade modificada.docx;0
 Alimentos transgênicos perfeição a que custo.docx;1
 Enganando o consumidor.docx;0
-Ibitinga, 7 de abril de 2018.docx;0
+Ibitinga, 7 de abril de 2018.docx;1
 Informação no rótulo de produtos transgênicos_ essencial ou dispensável.docx;0
 Informação é Meu Direito.docx;1
 O que contamina o homem não é somente o que sai da boca.docx;1
-Os alimentos transgênicos são alimentos geneticamente modificados.docx;1
+Os alimentos transgênicos são alimentos geneticamente modificados.docx;0
 Ouro preto [Preto], 01_04_2017.docx;1
 Rótulos mas [mais] elaborados.docx;0
-Senhor Senador.docx;1
+Senhor Senador.docx;0
 Será que o PLC nº 34 é realmente uma ameaça.docx;0
 Transgênico_ conhecer para decidir.docx;0
 Transgênicos_ T de temor.docx;0
@@ -147,7 +147,7 @@ O conservadorismo no Brasil.docx;1
 O futuro é agora.docx;1
 O homem é naturalmente bom.docx;1
 O movimento conservador_.docx;1
-O que falta ao Brasil para prosperar.docx;1
+O que falta ao Brasil para prosperar.docx;0
 Onda da justiça onda do bem.docx;1
 Polarização no Brasil.docx;1
 Por que uma onda conservadora.docx;1
@@ -233,7 +233,7 @@ Transformações laborais.docx;1
 A inconstitucionalidade da prisão.docx;1
 A Lei Fleury do século XXI.docx;1
 Assunto que repercute de forma constante.docx;1
-Comenta-se que o ex-presidente Lula.docx;1
+Comenta-se que o ex-presidente Lula.docx;0
 Condenação em segunda instância.docx;1
 Constituicao ou liberdade.docx;1
 Em caso de duvida liberdade ou prisao.docx;1
@@ -329,4 +329,4 @@ Povo que anda com fé.docx;1
 Ser vencedor é uma escolha.docx;1
 Vencer na vida.docx;1
 Vencer ou ser.docx;1
-execution_time;108.82097900000008
+execution_time;117.55561279999529

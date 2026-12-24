@@ -329,4 +329,4 @@ Povo que anda com fé.docx;1
 Ser vencedor é uma escolha.docx;1
 Vencer na vida.docx;1
 Vencer ou ser.docx;1
-execution_time;254.8561841999981
+execution_time;249.46769539999514

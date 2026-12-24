@@ -1,19 +1,19 @@
 A controversia dos insumos agrícolas.docx;1
-A liberação de agrotoxicos.docx;1
+A liberação de agrotoxicos.docx;0
 A praga dos pesticidas.docx;1
 A toxicidade na produtividade.docx;1
 Agrotoxico e suas consequencias.docx;1
 Agrotoxicos e Defensores Agrícolas.docx;1
 Agrotoxicos x Alimentos Organicos.docx;0
-Agrotóxicos sao polemicos.docx;1
-As consequências do pos-revolucao verde.docx;0
+Agrotóxicos sao polemicos.docx;0
+As consequências do pos-revolucao verde.docx;1
 Defensivos agrícolas problema impactante.docx;1
 No que se refere a producao de alimentos.docx;1
 Nomenclatura propaganda e saude.docx;1
 O nome e o menos importante.docx;1
-O perigo esta na mesa.docx;1
+O perigo esta na mesa.docx;0
 Para um futuro sustentavel.docx;1
-Pesticida.docx;1
+Pesticida.docx;0
 Sinonimo de contaminação e indiferença política.docx;1
 Superando a insegurança alimentar.docx;0
 Uma producao livre de preconceitos.docx;1
@@ -151,7 +151,7 @@ O que falta ao Brasil para prosperar.docx;1
 Onda da justiça onda do bem.docx;1
 Polarização no Brasil.docx;1
 Por que uma onda conservadora.docx;1
-Um novo olhar sobre o Brasil.docx;1
+Um novo olhar sobre o Brasil.docx;0
 A ciência na era da pós-verdade.docx;1
 A ciência pode ser questionada.docx;1
 A ciência é uma instituição legítima.docx;1
@@ -196,7 +196,7 @@ A Amazônia é nossa.docx;1
 A Caixa de Pandora Brasileira.docx;1
 A falsa posse sob [sobre] a natureza.docx;1
 Amazonas, um bem de todos nós.docx;0
-Amazonas.docx;0
+Amazonas.docx;1
 Amazônia deve ser preocupação da população brasileira.docx;1
 Amazônia e o mundo.docx;1
 Amazônia e sua riqueza compartilhada.docx;1
@@ -214,14 +214,14 @@ somos responsável [Somos responsáveis].docx;1
 A era da reinvenção profissional.docx;1
 A qualificação profissional no Brasil.docx;1
 Aumento do desemprego no mundo tecnológico.docx;1
-Avanços tecnológicos.docx;None
+Avanços tecnológicos.docx;0
 Futuro da crise do desemprego.docx;1
 Nações unidas contra o desemprego.docx;1
 O advento tecnológico.docx;1
 O emprego do futuro.docx;1
 O futuro dos desempregados no Brasil.docx;1
 O progresso da tecnologia.docx;1
-Os impasses do desemprego aliado às mudanças sociais.docx;None
+Os impasses do desemprego aliado às mudanças sociais.docx;0
 Peão também é gente.docx;1
 Procura-se futuro.docx;1
 Qualificação Coerente.docx;None
@@ -253,7 +253,7 @@ Tardia e eficaz.docx;1
 A atual importancia do Supremo.docx;0
 A Corte Suprema.docx;0
 A democracia estende-se ao STF.docx;0
-A imparcialidade do Supremo.docx;1
+A imparcialidade do Supremo.docx;0
 A insatisfacao com a Cupula do Judiciario.docx;0
 A integridade do papel do STF.docx;0
 A lacuna entre sociedade e o governo.docx;0
@@ -303,7 +303,7 @@ Mudanças ambientais e sociais.docx;1
 Natureza caótica.docx;1
 Natureza e desenvolvimento sustentável.docx;1
 O aquecimento global e os ursos.docx;1
-O dilema ecológico.docx;0
+O dilema ecológico.docx;1
 Os novos vizinhos.docx;1
 Proezas da humanidade, até que ponto chegaremos.docx;1
 Transtorno climático na Rússia.docx;1
@@ -329,4 +329,4 @@ Povo que anda com fé.docx;1
 Ser vencedor é uma escolha.docx;1
 Vencer na vida.docx;1
 Vencer ou ser.docx;1
-execution_time;1407.5268213000018
+execution_time;1398.2399109000035
