@@ -4,7 +4,7 @@ A praga dos pesticidas.docx;1
 A toxicidade na produtividade.docx;1
 Agrotoxico e suas consequencias.docx;1
 Agrotoxicos e Defensores Agrícolas.docx;1
-Agrotoxicos x Alimentos Organicos.docx;1
+Agrotoxicos x Alimentos Organicos.docx;0
 Agrotóxicos sao polemicos.docx;1
 As consequências do pos-revolucao verde.docx;1
 Defensivos agrícolas problema impactante.docx;1
@@ -15,7 +15,7 @@ O perigo esta na mesa.docx;1
 Para um futuro sustentavel.docx;1
 Pesticida.docx;1
 Sinonimo de contaminação e indiferença política.docx;1
-Superando a insegurança alimentar.docx;1
+Superando a insegurança alimentar.docx;0
 Uma producao livre de preconceitos.docx;1
 Veneno para o campo e para o homem.docx;1
 A Mitologênese.docx;1
@@ -29,7 +29,7 @@ Inrevolução poshumana.docx;1
 Mundo moderno e suas tecnologias.docx;1
 Não a centralização.docx;1
 O avanço da tecnologia.docx;1
-O avanço tecnologico um conforto para poucos.docx;1
+O avanço tecnologico um conforto para poucos.docx;0
 O Avanço Tecnológico Progresso ou Perigo.docx;1
 O verdadeiro limite humano.docx;1
 Os perigos da uniformidade.docx;1
@@ -47,7 +47,7 @@ Criptomoeda um passo precipitado.docx;1
 Criptomoeda.docx;1
 Criptomoedas investimento de alto risco.docx;1
 Criptomoedas uma analise.docx;1
-Inovacao social.docx;1
+Inovacao social.docx;0
 Menos influencia estatal.docx;1
 O novo sistema financeiro mundial.docx;1
 Problematicas para utilizacao das criptomoedas.docx;1
@@ -96,24 +96,24 @@ O hino nas escolas.docx;1
 O nacionalismo é o fim, mas esse é o meio.docx;1
 Paz no futuro e glória no passado.docx;1
 Um ritual em desuso.docx;1
-A Desinformação sobre Produtos Transgênicos.docx;1
-A presença gráfica de produtos transgênicos.docx;1
-Alimentos transgênicos a novidade modificada.docx;1
+A Desinformação sobre Produtos Transgênicos.docx;0
+A presença gráfica de produtos transgênicos.docx;0
+Alimentos transgênicos a novidade modificada.docx;0
 Alimentos transgênicos perfeição a que custo.docx;1
-Enganando o consumidor.docx;1
+Enganando o consumidor.docx;0
 Ibitinga, 7 de abril de 2018.docx;1
-Informação no rótulo de produtos transgênicos_ essencial ou dispensável.docx;1
+Informação no rótulo de produtos transgênicos_ essencial ou dispensável.docx;0
 Informação é Meu Direito.docx;1
 O que contamina o homem não é somente o que sai da boca.docx;1
-Os alimentos transgênicos são alimentos geneticamente modificados.docx;1
+Os alimentos transgênicos são alimentos geneticamente modificados.docx;0
 Ouro preto [Preto], 01_04_2017.docx;1
 Rótulos mas [mais] elaborados.docx;1
-Senhor Senador.docx;1
-Será que o PLC nº 34 é realmente uma ameaça.docx;1
-Transgênico_ conhecer para decidir.docx;1
+Senhor Senador.docx;0
+Será que o PLC nº 34 é realmente uma ameaça.docx;0
+Transgênico_ conhecer para decidir.docx;0
 Transgênicos_ T de temor.docx;1
 Vossa excelência Exmo.docx;1
-É transgênico.docx;1
+É transgênico.docx;0
 Braxit.docx;1
 Desafios de um país em desenvolvimento.docx;1
 Desafios na imigração de refugiados.docx;1
@@ -147,7 +147,7 @@ O conservadorismo no Brasil.docx;1
 O futuro é agora.docx;1
 O homem é naturalmente bom.docx;1
 O movimento conservador_.docx;1
-O que falta ao Brasil para prosperar.docx;1
+O que falta ao Brasil para prosperar.docx;0
 Onda da justiça onda do bem.docx;1
 Polarização no Brasil.docx;1
 Por que uma onda conservadora.docx;1
@@ -195,8 +195,8 @@ Uma faca de dois gumes.docx;1
 A Amazônia é nossa.docx;1
 A Caixa de Pandora Brasileira.docx;1
 A falsa posse sob [sobre] a natureza.docx;1
-Amazonas, um bem de todos nós.docx;1
-Amazonas.docx;1
+Amazonas, um bem de todos nós.docx;0
+Amazonas.docx;0
 Amazônia deve ser preocupação da população brasileira.docx;1
 Amazônia e o mundo.docx;1
 Amazônia e sua riqueza compartilhada.docx;1
@@ -214,17 +214,17 @@ somos responsável [Somos responsáveis].docx;1
 A era da reinvenção profissional.docx;1
 A qualificação profissional no Brasil.docx;1
 Aumento do desemprego no mundo tecnológico.docx;1
-Avanços tecnológicos.docx;1
+Avanços tecnológicos.docx;0
 Futuro da crise do desemprego.docx;1
 Nações unidas contra o desemprego.docx;1
 O advento tecnológico.docx;1
 O emprego do futuro.docx;1
 O futuro dos desempregados no Brasil.docx;1
 O progresso da tecnologia.docx;1
-Os impasses do desemprego aliado às mudanças sociais.docx;1
+Os impasses do desemprego aliado às mudanças sociais.docx;0
 Peão também é gente.docx;1
 Procura-se futuro.docx;1
-Qualificação Coerente.docx;1
+Qualificação Coerente.docx;0
 Qualificação e o futuro do emprego.docx;1
 Qualificação será o futuro do emprego.docx;1
 Qualificações para o mercado de trabalho.docx;1
@@ -250,32 +250,32 @@ Prisao ou Liberdade.docx;1
 Prisao precoce.docx;1
 Sim a condenacao em segunda instancia.docx;1
 Tardia e eficaz.docx;1
-A atual importancia do Supremo.docx;1
-A Corte Suprema.docx;1
-A democracia estende-se ao STF.docx;1
+A atual importancia do Supremo.docx;0
+A Corte Suprema.docx;0
+A democracia estende-se ao STF.docx;0
 A imparcialidade do Supremo.docx;1
-A insatisfacao com a Cupula do Judiciario.docx;1
-A integridade do papel do STF.docx;1
-A lacuna entre sociedade e o governo.docx;1
-A repentina visibilidade do STF.docx;1
-Amadurecimento da sociedade e o STF.docx;1
-Anseio do Povo.docx;1
-Censura ao Supremo Tribunal Federal versus opiniao pública.docx;1
-Contrato social quebrado.docx;1
-Fenomeno de justica.docx;1
-Ministros ou Cesares.docx;1
-Ministros, não heróis.docx;1
-Opiniao Leiga.docx;1
-orgão maximo.docx;1
-STF um orgão politico ou juridico.docx;1
-Um poder judiciario transparente.docx;1
-Uniao entre o orgão publico e a opiniao publica.docx;1
+A insatisfacao com a Cupula do Judiciario.docx;0
+A integridade do papel do STF.docx;0
+A lacuna entre sociedade e o governo.docx;0
+A repentina visibilidade do STF.docx;0
+Amadurecimento da sociedade e o STF.docx;0
+Anseio do Povo.docx;0
+Censura ao Supremo Tribunal Federal versus opiniao pública.docx;0
+Contrato social quebrado.docx;0
+Fenomeno de justica.docx;0
+Ministros ou Cesares.docx;0
+Ministros, não heróis.docx;0
+Opiniao Leiga.docx;0
+orgão maximo.docx;0
+STF um orgão politico ou juridico.docx;0
+Um poder judiciario transparente.docx;0
+Uniao entre o orgão publico e a opiniao publica.docx;0
 A crise das universidades públicas no Brasil.docx;1
 A desigualdade no ensino brasileiro.docx;1
 A privatização e o aumento da desigualdade.docx;1
 Crise na educação.docx;1
 Desigualdade na educação.docx;1
-Educação brasileira_ conhecimento já.docx;1
+Educação brasileira_ conhecimento já.docx;None
 Educação gratuita para quem realmente precisa.docx;1
 Educação Pública_ Trabalhando pela (des)igualdade.docx;1
 Educação é para todos.docx;1
@@ -323,10 +323,10 @@ O caminho do sucesso.docx;1
 O conhecimento liberta.docx;1
 O estudo é a base para melhorar de vida.docx;1
 O mal do século e o combate através da fé.docx;1
-O que realmente é importante para a melhoria de vida.docx;0
-O que é mais importante para vencer na vida.docx;1
+O que realmente é importante para a melhoria de vida.docx;1
+O que é mais importante para vencer na vida.docx;0
 Povo que anda com fé.docx;1
 Ser vencedor é uma escolha.docx;1
 Vencer na vida.docx;1
 Vencer ou ser.docx;1
-execution_time;57.702000899997074
+execution_time;110.87708499999917

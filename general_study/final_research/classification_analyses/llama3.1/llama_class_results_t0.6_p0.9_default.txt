@@ -1,22 +1,22 @@
 A controversia dos insumos agrícolas.docx;1
-A liberação de agrotoxicos.docx;0
+A liberação de agrotoxicos.docx;1
 A praga dos pesticidas.docx;1
 A toxicidade na produtividade.docx;1
-Agrotoxico e suas consequencias.docx;0
+Agrotoxico e suas consequencias.docx;1
 Agrotoxicos e Defensores Agrícolas.docx;1
-Agrotoxicos x Alimentos Organicos.docx;0
-Agrotóxicos sao polemicos.docx;0
-As consequências do pos-revolucao verde.docx;0
+Agrotoxicos x Alimentos Organicos.docx;1
+Agrotóxicos sao polemicos.docx;1
+As consequências do pos-revolucao verde.docx;1
 Defensivos agrícolas problema impactante.docx;1
 No que se refere a producao de alimentos.docx;1
 Nomenclatura propaganda e saude.docx;1
 O nome e o menos importante.docx;1
-O perigo esta na mesa.docx;0
+O perigo esta na mesa.docx;1
 Para um futuro sustentavel.docx;1
-Pesticida.docx;1
+Pesticida.docx;0
 Sinonimo de contaminação e indiferença política.docx;1
 Superando a insegurança alimentar.docx;1
-Uma producao livre de preconceitos.docx;0
+Uma producao livre de preconceitos.docx;1
 Veneno para o campo e para o homem.docx;1
 A Mitologênese.docx;1
 A solução esta no futuro.docx;1
@@ -29,8 +29,8 @@ Inrevolução poshumana.docx;1
 Mundo moderno e suas tecnologias.docx;1
 Não a centralização.docx;1
 O avanço da tecnologia.docx;1
-O avanço tecnologico um conforto para poucos.docx;0
-O Avanço Tecnológico Progresso ou Perigo.docx;0
+O avanço tecnologico um conforto para poucos.docx;1
+O Avanço Tecnológico Progresso ou Perigo.docx;1
 O verdadeiro limite humano.docx;1
 Os perigos da uniformidade.docx;1
 Pre-Conceito.docx;1
@@ -47,13 +47,13 @@ Criptomoeda um passo precipitado.docx;1
 Criptomoeda.docx;1
 Criptomoedas investimento de alto risco.docx;1
 Criptomoedas uma analise.docx;1
-Inovacao social.docx;0
+Inovacao social.docx;1
 Menos influencia estatal.docx;1
 O novo sistema financeiro mundial.docx;1
 Problematicas para utilizacao das criptomoedas.docx;1
 Revolucao e evolucao.docx;1
 Revolucao economica moderna.docx;1
-Revolucao Universal.docx;0
+Revolucao Universal.docx;1
 Revolucoes necessarias.docx;1
 Segundo Zygmunt Bauman.docx;1
 Um mundo oculto.docx;1
@@ -118,7 +118,7 @@ Braxit.docx;1
 Desafios de um país em desenvolvimento.docx;1
 Desafios na imigração de refugiados.docx;1
 Divergência de opiniões.docx;1
-Esse Bolsonaro realmente vai ser um perigo.docx;0
+Esse Bolsonaro realmente vai ser um perigo.docx;1
 Gente como a gente.docx;1
 Humanização versus Imigração.docx;1
 Imigração ou problematização.docx;1
@@ -132,7 +132,7 @@ Por que sair do acordo de migração da ONU é um erro.docx;1
 por uma migração segura, ordenada e regular.docx;1
 Solidariedade brasileira.docx;1
 Sonho imigrante.docx;1
-Um caso precário.docx;0
+Um caso precário.docx;1
 A nova hegemonia política do Brasil.docx;1
 A onda conservadora e o Brasil nos próximos anos.docx;1
 A onda democrática.docx;1
@@ -147,14 +147,14 @@ O conservadorismo no Brasil.docx;1
 O futuro é agora.docx;1
 O homem é naturalmente bom.docx;1
 O movimento conservador_.docx;1
-O que falta ao Brasil para prosperar.docx;0
+O que falta ao Brasil para prosperar.docx;1
 Onda da justiça onda do bem.docx;1
 Polarização no Brasil.docx;1
 Por que uma onda conservadora.docx;1
 Um novo olhar sobre o Brasil.docx;1
 A ciência na era da pós-verdade.docx;1
 A ciência pode ser questionada.docx;1
-A ciência é uma instituição legítima.docx;0
+A ciência é uma instituição legítima.docx;1
 A informação em um mundo de manipulação.docx;1
 A nova ciência_ a eficiência da vacinação.docx;1
 A pós-verdade face aos dogmas da Ciência.docx;1
@@ -163,7 +163,7 @@ A verdade absoluta através dos anos.docx;1
 Autenticidade de informação.docx;1
 Ciência que impulsiona.docx;1
 Crise na credibilidade.docx;1
-De acordo com a poesia do poeta maranhense.docx;0
+De acordo com a poesia do poeta maranhense.docx;1
 Falso Iluminismo.docx;1
 Fatos que desaparecem.docx;1
 Geração de _Pós-Verdadeiros_.docx;1
@@ -196,7 +196,7 @@ A Amazônia é nossa.docx;1
 A Caixa de Pandora Brasileira.docx;1
 A falsa posse sob [sobre] a natureza.docx;1
 Amazonas, um bem de todos nós.docx;1
-Amazonas.docx;0
+Amazonas.docx;1
 Amazônia deve ser preocupação da população brasileira.docx;1
 Amazônia e o mundo.docx;1
 Amazônia e sua riqueza compartilhada.docx;1
@@ -221,10 +221,10 @@ O advento tecnológico.docx;1
 O emprego do futuro.docx;1
 O futuro dos desempregados no Brasil.docx;1
 O progresso da tecnologia.docx;1
-Os impasses do desemprego aliado às mudanças sociais.docx;0
+Os impasses do desemprego aliado às mudanças sociais.docx;1
 Peão também é gente.docx;1
 Procura-se futuro.docx;1
-Qualificação Coerente.docx;0
+Qualificação Coerente.docx;1
 Qualificação e o futuro do emprego.docx;1
 Qualificação será o futuro do emprego.docx;1
 Qualificações para o mercado de trabalho.docx;1
@@ -250,39 +250,39 @@ Prisao ou Liberdade.docx;1
 Prisao precoce.docx;1
 Sim a condenacao em segunda instancia.docx;1
 Tardia e eficaz.docx;1
-A atual importancia do Supremo.docx;0
-A Corte Suprema.docx;0
-A democracia estende-se ao STF.docx;0
-A imparcialidade do Supremo.docx;0
-A insatisfacao com a Cupula do Judiciario.docx;0
-A integridade do papel do STF.docx;0
-A lacuna entre sociedade e o governo.docx;0
-A repentina visibilidade do STF.docx;0
-Amadurecimento da sociedade e o STF.docx;0
-Anseio do Povo.docx;0
-Censura ao Supremo Tribunal Federal versus opiniao pública.docx;0
-Contrato social quebrado.docx;0
-Fenomeno de justica.docx;0
-Ministros ou Cesares.docx;0
-Ministros, não heróis.docx;0
-Opiniao Leiga.docx;0
-orgão maximo.docx;0
-STF um orgão politico ou juridico.docx;0
-Um poder judiciario transparente.docx;0
-Uniao entre o orgão publico e a opiniao publica.docx;0
+A atual importancia do Supremo.docx;1
+A Corte Suprema.docx;1
+A democracia estende-se ao STF.docx;1
+A imparcialidade do Supremo.docx;1
+A insatisfacao com a Cupula do Judiciario.docx;1
+A integridade do papel do STF.docx;1
+A lacuna entre sociedade e o governo.docx;1
+A repentina visibilidade do STF.docx;1
+Amadurecimento da sociedade e o STF.docx;1
+Anseio do Povo.docx;1
+Censura ao Supremo Tribunal Federal versus opiniao pública.docx;1
+Contrato social quebrado.docx;1
+Fenomeno de justica.docx;1
+Ministros ou Cesares.docx;1
+Ministros, não heróis.docx;1
+Opiniao Leiga.docx;1
+orgão maximo.docx;1
+STF um orgão politico ou juridico.docx;1
+Um poder judiciario transparente.docx;1
+Uniao entre o orgão publico e a opiniao publica.docx;1
 A crise das universidades públicas no Brasil.docx;1
 A desigualdade no ensino brasileiro.docx;1
 A privatização e o aumento da desigualdade.docx;1
 Crise na educação.docx;1
 Desigualdade na educação.docx;1
-Educação brasileira_ conhecimento já.docx;0
+Educação brasileira_ conhecimento já.docx;1
 Educação gratuita para quem realmente precisa.docx;1
 Educação Pública_ Trabalhando pela (des)igualdade.docx;1
 Educação é para todos.docx;1
 Em busca dos seus direitos.docx;1
 Ensino público superior híbrido.docx;1
 Gasto nas universidades.docx;1
-O de cima sobe e o de baixo desce.docx;0
+O de cima sobe e o de baixo desce.docx;1
 O dilema do ensino superior.docx;1
 O preço de um sonho.docx;1
 Pública e gratuita.docx;1
@@ -303,7 +303,7 @@ Mudanças ambientais e sociais.docx;1
 Natureza caótica.docx;1
 Natureza e desenvolvimento sustentável.docx;1
 O aquecimento global e os ursos.docx;1
-O dilema ecológico.docx;0
+O dilema ecológico.docx;1
 Os novos vizinhos.docx;1
 Proezas da humanidade, até que ponto chegaremos.docx;1
 Transtorno climático na Rússia.docx;1
@@ -323,10 +323,10 @@ O caminho do sucesso.docx;1
 O conhecimento liberta.docx;1
 O estudo é a base para melhorar de vida.docx;1
 O mal do século e o combate através da fé.docx;1
-O que realmente é importante para a melhoria de vida.docx;1
-O que é mais importante para vencer na vida.docx;0
+O que realmente é importante para a melhoria de vida.docx;0
+O que é mais importante para vencer na vida.docx;1
 Povo que anda com fé.docx;1
 Ser vencedor é uma escolha.docx;1
 Vencer na vida.docx;1
 Vencer ou ser.docx;1
-execution_time;204.6527855000022
+execution_time;59.1649884

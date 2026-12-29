@@ -1,29 +1,29 @@
 A controversia dos insumos agrícolas.docx;1
-A liberação de agrotoxicos.docx;1
+A liberação de agrotoxicos.docx;0
 A praga dos pesticidas.docx;1
 A toxicidade na produtividade.docx;1
 Agrotoxico e suas consequencias.docx;1
 Agrotoxicos e Defensores Agrícolas.docx;1
 Agrotoxicos x Alimentos Organicos.docx;1
 Agrotóxicos sao polemicos.docx;1
-As consequências do pos-revolucao verde.docx;1
+As consequências do pos-revolucao verde.docx;0
 Defensivos agrícolas problema impactante.docx;1
 No que se refere a producao de alimentos.docx;1
 Nomenclatura propaganda e saude.docx;1
 O nome e o menos importante.docx;1
 O perigo esta na mesa.docx;1
-Para um futuro sustentavel.docx;1
+Para um futuro sustentavel.docx;0
 Pesticida.docx;1
 Sinonimo de contaminação e indiferença política.docx;1
-Superando a insegurança alimentar.docx;1
+Superando a insegurança alimentar.docx;0
 Uma producao livre de preconceitos.docx;1
-Veneno para o campo e para o homem.docx;1
+Veneno para o campo e para o homem.docx;0
 A Mitologênese.docx;1
 A solução esta no futuro.docx;1
 A tecnologia a serviço da medicina.docx;1
 Assim caminha a humanidade.docx;1
 Avanços tecnologicos_ realidade X especulacao.docx;1
-Evidente e o desenvolvimento.docx;1
+Evidente e o desenvolvimento.docx;0
 Existem limites na esfera científica pelo bem da evolução.docx;1
 Inrevolução poshumana.docx;1
 Mundo moderno e suas tecnologias.docx;1
@@ -55,7 +55,7 @@ Revolucao e evolucao.docx;1
 Revolucao economica moderna.docx;1
 Revolucao Universal.docx;1
 Revolucoes necessarias.docx;1
-Segundo Zygmunt Bauman.docx;1
+Segundo Zygmunt Bauman.docx;0
 Um mundo oculto.docx;1
 A Epidermia da Obesidade.docx;1
 A Falta de Educação Alimentar.docx;1
@@ -96,7 +96,7 @@ O hino nas escolas.docx;1
 O nacionalismo é o fim, mas esse é o meio.docx;1
 Paz no futuro e glória no passado.docx;1
 Um ritual em desuso.docx;1
-A Desinformação sobre Produtos Transgênicos.docx;1
+A Desinformação sobre Produtos Transgênicos.docx;0
 A presença gráfica de produtos transgênicos.docx;1
 Alimentos transgênicos a novidade modificada.docx;1
 Alimentos transgênicos perfeição a que custo.docx;1
@@ -156,7 +156,7 @@ A ciência na era da pós-verdade.docx;1
 A ciência pode ser questionada.docx;1
 A ciência é uma instituição legítima.docx;1
 A informação em um mundo de manipulação.docx;1
-A nova ciência_ a eficiência da vacinação.docx;1
+A nova ciência_ a eficiência da vacinação.docx;0
 A pós-verdade face aos dogmas da Ciência.docx;1
 A recusa da vacina.docx;1
 A verdade absoluta através dos anos.docx;1
@@ -188,7 +188,7 @@ Os riscos da posse de armas no país da ignorância.docx;1
 Posse de armas.docx;1
 Posse de armas_ o dilema da segurança pessoal no Brasil.docx;1
 Posse de armas_ será tal medida eficaz.docx;1
-Posse de educação.docx;1
+Posse de educação.docx;0
 Segurança para quem.docx;1
 Um tiro no pé.docx;1
 Uma faca de dois gumes.docx;1
@@ -196,7 +196,7 @@ A Amazônia é nossa.docx;1
 A Caixa de Pandora Brasileira.docx;1
 A falsa posse sob [sobre] a natureza.docx;1
 Amazonas, um bem de todos nós.docx;1
-Amazonas.docx;1
+Amazonas.docx;0
 Amazônia deve ser preocupação da população brasileira.docx;1
 Amazônia e o mundo.docx;1
 Amazônia e sua riqueza compartilhada.docx;1
@@ -214,7 +214,7 @@ somos responsável [Somos responsáveis].docx;1
 A era da reinvenção profissional.docx;1
 A qualificação profissional no Brasil.docx;1
 Aumento do desemprego no mundo tecnológico.docx;1
-Avanços tecnológicos.docx;0
+Avanços tecnológicos.docx;1
 Futuro da crise do desemprego.docx;1
 Nações unidas contra o desemprego.docx;1
 O advento tecnológico.docx;1
@@ -222,7 +222,7 @@ O emprego do futuro.docx;1
 O futuro dos desempregados no Brasil.docx;1
 O progresso da tecnologia.docx;1
 Os impasses do desemprego aliado às mudanças sociais.docx;1
-Peão também é gente.docx;1
+Peão também é gente.docx;0
 Procura-se futuro.docx;1
 Qualificação Coerente.docx;1
 Qualificação e o futuro do emprego.docx;1
@@ -233,7 +233,7 @@ Transformações laborais.docx;1
 A inconstitucionalidade da prisão.docx;1
 A Lei Fleury do século XXI.docx;1
 Assunto que repercute de forma constante.docx;1
-Comenta-se que o ex-presidente Lula.docx;0
+Comenta-se que o ex-presidente Lula.docx;1
 Condenação em segunda instância.docx;1
 Constituicao ou liberdade.docx;1
 Em caso de duvida liberdade ou prisao.docx;1
@@ -250,26 +250,26 @@ Prisao ou Liberdade.docx;1
 Prisao precoce.docx;1
 Sim a condenacao em segunda instancia.docx;1
 Tardia e eficaz.docx;1
-A atual importancia do Supremo.docx;1
-A Corte Suprema.docx;1
-A democracia estende-se ao STF.docx;1
-A imparcialidade do Supremo.docx;1
-A insatisfacao com a Cupula do Judiciario.docx;1
-A integridade do papel do STF.docx;1
-A lacuna entre sociedade e o governo.docx;1
-A repentina visibilidade do STF.docx;1
-Amadurecimento da sociedade e o STF.docx;1
-Anseio do Povo.docx;1
-Censura ao Supremo Tribunal Federal versus opiniao pública.docx;1
-Contrato social quebrado.docx;1
-Fenomeno de justica.docx;1
-Ministros ou Cesares.docx;1
-Ministros, não heróis.docx;1
-Opiniao Leiga.docx;1
-orgão maximo.docx;1
-STF um orgão politico ou juridico.docx;1
-Um poder judiciario transparente.docx;1
-Uniao entre o orgão publico e a opiniao publica.docx;1
+A atual importancia do Supremo.docx;0
+A Corte Suprema.docx;0
+A democracia estende-se ao STF.docx;0
+A imparcialidade do Supremo.docx;0
+A insatisfacao com a Cupula do Judiciario.docx;0
+A integridade do papel do STF.docx;0
+A lacuna entre sociedade e o governo.docx;0
+A repentina visibilidade do STF.docx;0
+Amadurecimento da sociedade e o STF.docx;0
+Anseio do Povo.docx;0
+Censura ao Supremo Tribunal Federal versus opiniao pública.docx;0
+Contrato social quebrado.docx;0
+Fenomeno de justica.docx;0
+Ministros ou Cesares.docx;0
+Ministros, não heróis.docx;0
+Opiniao Leiga.docx;0
+orgão maximo.docx;0
+STF um orgão politico ou juridico.docx;0
+Um poder judiciario transparente.docx;0
+Uniao entre o orgão publico e a opiniao publica.docx;0
 A crise das universidades públicas no Brasil.docx;1
 A desigualdade no ensino brasileiro.docx;1
 A privatização e o aumento da desigualdade.docx;1
@@ -303,7 +303,7 @@ Mudanças ambientais e sociais.docx;1
 Natureza caótica.docx;1
 Natureza e desenvolvimento sustentável.docx;1
 O aquecimento global e os ursos.docx;1
-O dilema ecológico.docx;1
+O dilema ecológico.docx;0
 Os novos vizinhos.docx;1
 Proezas da humanidade, até que ponto chegaremos.docx;1
 Transtorno climático na Rússia.docx;1
@@ -324,9 +324,9 @@ O conhecimento liberta.docx;1
 O estudo é a base para melhorar de vida.docx;1
 O mal do século e o combate através da fé.docx;1
 O que realmente é importante para a melhoria de vida.docx;1
-O que é mais importante para vencer na vida.docx;1
+O que é mais importante para vencer na vida.docx;0
 Povo que anda com fé.docx;1
 Ser vencedor é uma escolha.docx;1
-Vencer na vida.docx;1
+Vencer na vida.docx;0
 Vencer ou ser.docx;1
-execution_time;249.46769539999514
+execution_time;211.7267786000001
