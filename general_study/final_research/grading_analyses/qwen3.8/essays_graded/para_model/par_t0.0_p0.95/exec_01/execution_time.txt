@@ -1,0 +1,5 @@
+execution_time_c1;238.9298695999969
+execution_time_c2;217.54992559999664
+execution_time_c3;221.31912389999343
+execution_time_c4;219.3933027000021
+execution_time_c5;219.9885015999971
