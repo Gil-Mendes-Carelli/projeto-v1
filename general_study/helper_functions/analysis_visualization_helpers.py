@@ -4,6 +4,7 @@ from typing import Any, TypeAlias
 import matplotlib.pyplot as plt
 import pandas as pd
 from matplotlib.axes import Axes
+from matplotlib.colorbar import Colorbar
 from matplotlib.container import BarContainer
 from matplotlib.figure import Figure
 from matplotlib.ticker import FormatStrFormatter, PercentFormatter
@@ -63,6 +64,15 @@ def _draw_confusion_matrix(
         display_labels=["Anulada (0)", "Válida (1)"],
     )
     matrix_display.plot(cmap="Blues", include_values=False, ax=axis)
+    if normalized and matrix_display.im_ is not None:
+        normalized_colorbar: Colorbar | None = matrix_display.im_.colorbar
+        if normalized_colorbar is not None:
+            normalized_colorbar.set_label(
+                "Percentual dentro da classe humana por linha"
+            )
+            normalized_colorbar.ax.yaxis.set_major_formatter(
+                PercentFormatter(xmax=1.0)
+            )
 
     confusion_cell_labels: list[list[str]] = [
         ["VN\nVerdadeiro negativo", "FP\nFalso positivo"],
